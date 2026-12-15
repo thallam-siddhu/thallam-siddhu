@@ -1,2034 +1,780 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Thallam Siddhu | Official Portfolio</title>
-
-    <meta name="description"
-          content="Official portfolio of Thallam Siddhu, Computer Science and Engineering student, software developer, and technology project builder.">
-
-    <meta name="keywords"
-          content="Thallam Siddhu, Software Developer, Computer Science, Python, Flask, Projects, Portfolio, Dhaanish Ahmed College of Engineering">
-
-    <meta name="author" content="Thallam Siddhu">
-    <meta name="robots" content="index, follow">
-
-    <link rel="canonical"
-          href="https://thallam-siddhu.github.io/thallam-siddhu/">
-
-    <link rel="icon" type="image/png" href="logo.png">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Thallam Siddhu | Official Portfolio">
-    <meta property="og:description"
-          content="Official portfolio of Thallam Siddhu — Computer Science and Engineering student and software developer.">
-    <meta property="og:type" content="website">
-    <meta property="og:url"
-          content="https://thallam-siddhu.github.io/thallam-siddhu/">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-          rel="stylesheet">
-
-    <style>
-
-        :root {
-            --bg: #05070d;
-            --bg-soft: #0a0f1c;
-            --card: rgba(15, 23, 42, 0.65);
-            --card-hover: rgba(20, 30, 52, 0.9);
-
-            --white: #f8fafc;
-            --text: #d7deea;
-            --muted: #8c98aa;
-
-            --blue: #38bdf8;
-            --blue-dark: #2563eb;
-            --cyan: #06b6d4;
-
-            --border: rgba(255,255,255,0.08);
-            --border-hover: rgba(56,189,248,0.35);
-
-            --radius: 22px;
-            --transition: 0.35s cubic-bezier(.2,.8,.2,1);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: "Inter", sans-serif;
-            background:
-                radial-gradient(circle at 10% 10%, rgba(37,99,235,.12), transparent 35%),
-                radial-gradient(circle at 90% 40%, rgba(6,182,212,.08), transparent 35%),
-                var(--bg);
-
-            color: var(--white);
-            line-height: 1.7;
-            overflow-x: hidden;
-        }
-
-        a {
-            color: inherit;
-        }
-
-        /* =========================
-           NAVBAR
-        ========================= */
-
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 1000;
-
-            background: rgba(5,7,13,.72);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-
-            border-bottom: 1px solid var(--border);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: auto;
-
-            padding: 14px 25px;
-
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo-link {
-            display: flex;
-            align-items: center;
-
-            text-decoration: none;
-
-            transition: var(--transition);
-        }
-
-        .logo-link:hover {
-            transform: scale(1.04);
-            filter: drop-shadow(0 0 14px rgba(56,189,248,.35));
-        }
-
-        .logo {
-            width: 115px;
-            height: 52px;
-            object-fit: contain;
-        }
-
-        .nav-links {
-            list-style: none;
-
-            display: flex;
-            gap: 28px;
-        }
-
-        .nav-links a {
-            position: relative;
-
-            text-decoration: none;
-
-            color: var(--muted);
-
-            font-size: 14px;
-            font-weight: 500;
-
-            transition: var(--transition);
-        }
-
-        .nav-links a::after {
-            content: "";
-
-            position: absolute;
-            left: 0;
-            bottom: -7px;
-
-            width: 0;
-            height: 2px;
-
-            background: linear-gradient(
-                90deg,
-                var(--blue-dark),
-                var(--blue)
-            );
-
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover {
-            color: var(--white);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        /* =========================
-           HERO
-        ========================= */
-
-        .hero {
-            min-height: 100vh;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            text-align: center;
-
-            padding: 150px 25px 100px;
-
-            position: relative;
-        }
-
-        .hero::before {
-            content: "";
-
-            position: absolute;
-
-            width: 600px;
-            height: 600px;
-
-            left: 50%;
-            top: 40%;
-
-            transform: translate(-50%, -50%);
-
-            background: radial-gradient(
-                circle,
-                rgba(56,189,248,.12),
-                transparent 65%
-            );
-
-            filter: blur(50px);
-
-            pointer-events: none;
-        }
-
-        .hero-content {
-            max-width: 900px;
-
-            position: relative;
-
-            animation: heroIn 1s ease forwards;
-        }
-
-        .hero-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 9px;
-
-            padding: 7px 18px;
-
-            border: 1px solid rgba(56,189,248,.2);
-
-            background: rgba(56,189,248,.06);
-
-            border-radius: 30px;
-
-            color: var(--blue);
-
-            font-size: 12px;
-            font-weight: 700;
-
-            letter-spacing: 2px;
-
-            text-transform: uppercase;
-
-            margin-bottom: 30px;
-        }
-
-        .hero-badge::before {
-            content: "";
-
-            width: 7px;
-            height: 7px;
-
-            border-radius: 50%;
-
-            background: var(--blue);
-
-            box-shadow: 0 0 12px var(--blue);
-
-            animation: pulse 2s infinite;
-        }
-
-        .hero h1 {
-            font-family: "Space Grotesk", sans-serif;
-
-            font-size: clamp(58px, 10vw, 115px);
-
-            line-height: .95;
-
-            letter-spacing: -5px;
-
-            margin-bottom: 30px;
-        }
-
-        .hero h1 span:first-child {
-            color: var(--white);
-        }
-
-        .hero h1 span:last-child {
-            background: linear-gradient(
-                135deg,
-                #ffffff,
-                var(--blue),
-                var(--blue-dark)
-            );
-
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-
-            background-clip: text;
-        }
-
-        .hero-title {
-            color: #dbeafe;
-
-            font-size: clamp(19px, 3vw, 25px);
-
-            font-weight: 600;
-
-            margin-bottom: 15px;
-        }
-
-        .hero-description {
-            max-width: 700px;
-
-            margin: auto;
-
-            color: var(--muted);
-
-            font-size: 16px;
-        }
-
-        .hero-buttons {
-            margin-top: 40px;
-
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-
-            flex-wrap: wrap;
-        }
-
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-
-            padding: 14px 28px;
-
-            border-radius: 30px;
-
-            text-decoration: none;
-
-            font-size: 14px;
-            font-weight: 600;
-
-            background: linear-gradient(
-                135deg,
-                var(--blue-dark),
-                #1d4ed8
-            );
-
-            border: 1px solid rgba(255,255,255,.08);
-
-            box-shadow: 0 8px 30px rgba(37,99,235,.25);
-
-            transition: var(--transition);
-        }
-
-        .button:hover {
-            transform: translateY(-4px);
-
-            box-shadow:
-                0 14px 40px rgba(37,99,235,.35);
-        }
-
-        .button.secondary {
-            background: rgba(255,255,255,.04);
-
-            color: var(--white);
-
-            box-shadow: none;
-
-            border-color: var(--border);
-        }
-
-        .button.secondary:hover {
-            border-color: var(--border-hover);
-
-            background: rgba(255,255,255,.07);
-        }
-
-        /* =========================
-           SECTIONS
-        ========================= */
-
-        section {
-            max-width: 1100px;
-
-            margin: auto;
-
-            padding: 100px 25px;
-        }
-
-        .section-label {
-            color: var(--blue);
-
-            font-size: 11px;
-            font-weight: 700;
-
-            letter-spacing: 3px;
-
-            text-transform: uppercase;
-
-            margin-bottom: 10px;
-        }
-
-        .section-title {
-            font-family: "Space Grotesk", sans-serif;
-
-            font-size: clamp(32px, 5vw, 46px);
-
-            letter-spacing: -1.5px;
-
-            margin-bottom: 14px;
-        }
-
-        .section-line {
-            width: 55px;
-            height: 4px;
-
-            border-radius: 5px;
-
-            background: linear-gradient(
-                90deg,
-                var(--blue),
-                var(--blue-dark)
-            );
-
-            margin-bottom: 25px;
-        }
-
-        .section-description {
-            max-width: 720px;
-
-            color: var(--muted);
-
-            font-size: 16px;
-        }
-
-        /* =========================
-           GLASS CARD
-        ========================= */
-
-        .glass {
-            margin-top: 35px;
-
-            padding: 35px;
-
-            background: var(--card);
-
-            border: 1px solid var(--border);
-
-            border-radius: var(--radius);
-
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-
-            transition: var(--transition);
-        }
-
-        .glass:hover {
-            transform: translateY(-4px);
-
-            border-color: var(--border-hover);
-
-            background: var(--card-hover);
-
-            box-shadow:
-                0 20px 50px rgba(0,0,0,.25);
-        }
-
-        .glass p {
-            color: var(--text);
-
-            font-size: 15px;
-
-            line-height: 1.9;
-        }
-
-        /* =========================
-           ABOUT INFO
-        ========================= */
-
-        .info-grid {
-            margin-top: 30px;
-
-            display: grid;
-
-            grid-template-columns:
-                repeat(auto-fit, minmax(210px, 1fr));
-
-            gap: 15px;
-        }
-
-        .info-card {
-            padding: 22px;
-
-            background: rgba(255,255,255,.025);
-
-            border: 1px solid var(--border);
-
-            border-radius: 16px;
-
-            transition: var(--transition);
-        }
-
-        .info-card:hover {
-            transform: translateY(-5px);
-
-            border-color: var(--border-hover);
-        }
-
-        .info-card span {
-            display: block;
-
-            color: var(--blue);
-
-            font-size: 11px;
-
-            font-weight: 700;
-
-            text-transform: uppercase;
-
-            letter-spacing: 1px;
-
-            margin-bottom: 7px;
-        }
-
-        .info-card strong {
-            font-size: 15px;
-        }
-
-        /* =========================
-           SKILLS
-        ========================= */
-
-        .skills {
-            margin-top: 35px;
-
-            display: flex;
-
-            flex-wrap: wrap;
-
-            gap: 12px;
-        }
-
-        .skill {
-            padding: 10px 17px;
-
-            border-radius: 30px;
-
-            background: rgba(56,189,248,.06);
-
-            border: 1px solid rgba(56,189,248,.15);
-
-            color: #dbeafe;
-
-            font-size: 13px;
-            font-weight: 600;
-
-            transition: var(--transition);
-        }
-
-        .skill:hover {
-            transform: translateY(-3px);
-
-            background: rgba(56,189,248,.12);
-
-            border-color: var(--blue);
-        }
-
-        /* =========================
-           PROJECTS
-        ========================= */
-
-        .projects {
-            margin-top: 40px;
-
-            display: grid;
-
-            grid-template-columns:
-                repeat(auto-fit, minmax(280px, 1fr));
-
-            gap: 22px;
-        }
-
-        .project {
-            position: relative;
-
-            padding: 30px;
-
-            background: var(--card);
-
-            border: 1px solid var(--border);
-
-            border-radius: var(--radius);
-
-            overflow: hidden;
-
-            transition: var(--transition);
-        }
-
-        .project::before {
-            content: "";
-
-            position: absolute;
-
-            top: 0;
-            left: 0;
-
-            width: 100%;
-            height: 3px;
-
-            background: linear-gradient(
-                90deg,
-                var(--blue-dark),
-                var(--blue)
-            );
-
-            transform: scaleX(0);
-
-            transform-origin: left;
-
-            transition: var(--transition);
-        }
-
-        .project:hover {
-            transform: translateY(-8px);
-
-            border-color: var(--border-hover);
-
-            background: var(--card-hover);
-
-            box-shadow:
-                0 20px 45px rgba(0,0,0,.3);
-        }
-
-        .project:hover::before {
-            transform: scaleX(1);
-        }
-
-        .project-number {
-            color: var(--blue);
-
-            font-size: 11px;
-
-            font-weight: 700;
-
-            letter-spacing: 2px;
-
-            margin-bottom: 15px;
-        }
-
-        .project h3 {
-            font-family: "Space Grotesk", sans-serif;
-
-            font-size: 22px;
-
-            margin-bottom: 12px;
-        }
-
-        .project p {
-            color: var(--muted);
-
-            font-size: 14px;
-
-            line-height: 1.8;
-
-            margin-bottom: 22px;
-        }
-
-        .project-tag {
-            display: inline-block;
-
-            padding: 6px 12px;
-
-            border-radius: 20px;
-
-            background: rgba(56,189,248,.07);
-
-            border: 1px solid rgba(56,189,248,.15);
-
-            color: var(--blue);
-
-            font-size: 11px;
-
-            font-weight: 600;
-        }
-
-        /* =========================
-           EXPERIENCE
-        ========================= */
-
-        .timeline {
-            margin-top: 35px;
-
-            border-left: 1px solid rgba(56,189,248,.2);
-
-            padding-left: 25px;
-        }
-
-        .timeline-item {
-            position: relative;
-
-            padding: 5px 0 35px;
-        }
-
-        .timeline-item::before {
-            content: "";
-
-            position: absolute;
-
-            width: 9px;
-            height: 9px;
-
-            border-radius: 50%;
-
-            background: var(--blue);
-
-            left: -30px;
-            top: 11px;
-
-            box-shadow: 0 0 15px rgba(56,189,248,.5);
-        }
-
-        .timeline-item h3 {
-            font-size: 19px;
-
-            margin-bottom: 7px;
-        }
-
-        .timeline-item p {
-            color: var(--muted);
-
-            font-size: 14px;
-        }
-
-        /* =========================
-           CERTIFICATES
-        ========================= */
-
-        .certificates {
-            margin-top: 35px;
-
-            display: grid;
-
-            grid-template-columns:
-                repeat(auto-fit, minmax(280px, 1fr));
-
-            gap: 20px;
-        }
-
-        .certificate {
-            padding: 27px;
-
-            background: var(--card);
-
-            border: 1px solid var(--border);
-
-            border-radius: var(--radius);
-
-            transition: var(--transition);
-        }
-
-        .certificate-link {
-            display: block;
-            color: inherit;
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        .certificate-action {
-            display: inline-block;
-            margin-top: 18px;
-            color: var(--blue);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: .3px;
-        }
-
-        .certificate-link:focus-visible,
-        .project-link:focus-visible,
-        .social:focus-visible {
-            outline: 2px solid var(--blue);
-            outline-offset: 4px;
-        }
-
-        .certificate:hover {
-            transform: translateY(-6px);
-
-            border-color: var(--border-hover);
-        }
-
-        .certificate-label {
-            color: var(--blue);
-
-            font-size: 11px;
-
-            font-weight: 700;
-
-            letter-spacing: 2px;
-
-            margin-bottom: 12px;
-        }
-
-        .certificate h3 {
-            font-size: 19px;
-
-            margin-bottom: 8px;
-        }
-
-        .certificate p {
-            color: var(--muted);
-
-            font-size: 14px;
-        }
-
-        /* =========================
-           SOCIAL
-        ========================= */
-
-        .socials {
-            margin-top: 35px;
-
-            display: grid;
-
-            grid-template-columns:
-                repeat(auto-fit, minmax(220px, 1fr));
-
-            gap: 15px;
-        }
-
-        .social {
-            display: block;
-            cursor: pointer;
-            padding: 18px 20px;
-
-            background: rgba(255,255,255,.03);
-
-            border: 1px solid var(--border);
-
-            border-radius: 15px;
-
-            text-decoration: none;
-
-            transition: var(--transition);
-        }
-
-        .social:hover {
-            transform: translateY(-4px);
-
-            border-color: var(--blue);
-
-            background: rgba(56,189,248,.06);
-        }
-
-        .social strong {
-            display: block;
-
-            font-size: 14px;
-
-            margin-bottom: 3px;
-        }
-
-        .social span {
-            color: var(--muted);
-
-            font-size: 12px;
-        }
-
-        /* =========================
-           CONTACT
-        ========================= */
-
-        .contact-box {
-            margin-top: 35px;
-
-            display: grid;
-
-            grid-template-columns:
-                repeat(auto-fit, minmax(230px, 1fr));
-
-            gap: 15px;
-        }
-
-        .contact-item {
-            padding: 24px;
-
-            background: var(--card);
-
-            border: 1px solid var(--border);
-
-            border-radius: 17px;
-        }
-
-        .contact-item span {
-            display: block;
-
-            color: var(--blue);
-
-            font-size: 11px;
-
-            font-weight: 700;
-
-            text-transform: uppercase;
-
-            letter-spacing: 1.5px;
-
-            margin-bottom: 8px;
-        }
-
-        .contact-item p,
-        .contact-item a {
-            color: var(--text);
-
-            font-size: 14px;
-
-            text-decoration: none;
-        }
-
-        .contact-item a:hover {
-            color: var(--blue);
-        }
-
-        /* =========================
-           FOOTER
-        ========================= */
-
-        footer {
-            padding: 40px 20px;
-
-            text-align: center;
-
-            border-top: 1px solid var(--border);
-
-            color: var(--muted);
-
-            font-size: 13px;
-
-            background: rgba(3,5,10,.8);
-        }
-
-        footer strong {
-            color: var(--white);
-        }
-
-        /* =========================
-           SCROLL ANIMATION
-        ========================= */
-
-        .reveal {
-            opacity: 0;
-
-            transform: translateY(30px);
-
-            transition:
-                opacity .8s ease,
-                transform .8s ease;
-        }
-
-        .reveal.show {
-            opacity: 1;
-
-            transform: translateY(0);
-        }
-
-        /* =========================
-           KEYFRAMES
-        ========================= */
-
-        @keyframes heroIn {
-
-            from {
-                opacity: 0;
-                transform: translateY(25px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes pulse {
-
-            0%,
-            100% {
-                transform: scale(.85);
-                opacity: .5;
-            }
-
-            50% {
-                transform: scale(1.15);
-                opacity: 1;
-            }
-        }
-
-        /* =========================
-           MOBILE
-        ========================= */
-
-        @media (max-width: 800px) {
-
-            .nav-links {
-                display: none;
-            }
-
-            .logo {
-                width: 100px;
-                height: 46px;
-            }
-
-            .hero h1 {
-                letter-spacing: -3px;
-            }
-
-            section {
-                padding: 75px 20px;
-            }
-
-            .glass {
-                padding: 25px;
-            }
-        }
-
-        @media (max-width: 500px) {
-
-            .hero {
-                padding-left: 18px;
-                padding-right: 18px;
-            }
-
-            .hero h1 {
-                font-size: 58px;
-            }
-
-            .hero-description {
-                font-size: 14px;
-            }
-
-            .button {
-                width: 100%;
-            }
-
-            .projects {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* =========================
-           ENHANCED DESIGN
-        ========================= */
-
-        ::selection {
-            background: rgba(56,189,248,.25);
-            color: #fff;
-        }
-
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: -1;
-            background-image: radial-gradient(rgba(255,255,255,.055) 1px, transparent 1px);
-            background-size: 28px 28px;
-            mask-image: linear-gradient(to bottom, rgba(0,0,0,.65), transparent 75%);
-        }
-
-        .nav-container {
-            position: relative;
-        }
-
-        .menu-toggle {
-            display: none;
-            width: 44px;
-            height: 44px;
-            border: 1px solid var(--border);
-            border-radius: 13px;
-            background: rgba(255,255,255,.04);
-            cursor: pointer;
-            padding: 10px;
-        }
-
-        .menu-toggle span {
-            display: block;
-            height: 2px;
-            margin: 5px 0;
-            border-radius: 5px;
-            background: var(--white);
-            transition: var(--transition);
-        }
-
-        .mobile-menu {
-            display: none;
-        }
-
-        .hero-content {
-            animation: heroIn 1s ease forwards, floatHero 6s ease-in-out 1s infinite;
-        }
-
-        .hero-badge {
-            box-shadow: 0 0 35px rgba(56,189,248,.06);
-        }
-
-        .hero h1 {
-            text-shadow: 0 10px 60px rgba(56,189,248,.08);
-        }
-
-        .project-link {
-            color: inherit;
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        .project-icon {
-            width: 48px;
-            height: 48px;
-            display: grid;
-            place-items: center;
-            margin-bottom: 18px;
-            border-radius: 15px;
-            background: linear-gradient(135deg, rgba(37,99,235,.18), rgba(6,182,212,.08));
-            border: 1px solid rgba(56,189,248,.13);
-            font-size: 22px;
-            transition: var(--transition);
-        }
-
-        .project:hover .project-icon {
-            transform: rotate(-5deg) scale(1.08);
-            box-shadow: 0 10px 30px rgba(37,99,235,.16);
-        }
-
-        .project-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            margin-top: auto;
-        }
-
-        .project-arrow {
-            width: 34px;
-            height: 34px;
-            display: grid;
-            place-items: center;
-            border: 1px solid var(--border);
-            border-radius: 50%;
-            color: var(--blue);
-            font-size: 17px;
-            transition: var(--transition);
-        }
-
-        .project:hover .project-arrow {
-            transform: translate(3px, -3px);
-            border-color: var(--blue);
-            background: rgba(56,189,248,.08);
-        }
-
-        .project-current {
-            background: linear-gradient(145deg, rgba(56,189,248,.075), rgba(15,23,42,.72));
-            border-color: rgba(56,189,248,.18);
-        }
-
-        .project-current::after {
-            content: "";
-            position: absolute;
-            width: 150px;
-            height: 150px;
-            right: -75px;
-            bottom: -75px;
-            border-radius: 50%;
-            background: rgba(56,189,248,.08);
-            filter: blur(25px);
-        }
-
-        .project-status {
-            padding: 6px 10px;
-            border-radius: 20px;
-            color: #a7f3d0;
-            background: rgba(16,185,129,.08);
-            border: 1px solid rgba(16,185,129,.18);
-            font-size: 10px;
-            font-weight: 700;
-            white-space: nowrap;
-        }
-
-        .address-link {
-            display: block;
-            line-height: 1.65;
-        }
-
-        .contact-item {
-            transition: var(--transition);
-        }
-
-        .contact-item:hover {
-            transform: translateY(-5px);
-            border-color: var(--border-hover);
-            background: var(--card-hover);
-        }
-
-        .social, .certificate, .info-card, .skill {
-            will-change: transform;
-        }
-
-        @keyframes floatHero {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-7px); }
-        }
-
-        @media (max-width: 800px) {
-            .nav-container {
-                padding: 10px 18px;
-            }
-
-            .nav-links {
-                display: none;
-            }
-
-            .menu-toggle {
-                display: block;
-            }
-
-            .mobile-menu {
-                display: flex;
-                max-height: 0;
-                overflow: hidden;
-                flex-direction: column;
-                padding: 0 20px;
-                background: rgba(5,7,13,.94);
-                backdrop-filter: blur(22px);
-                transition: max-height .4s ease, padding .4s ease;
-            }
-
-            .mobile-menu.open {
-                max-height: 500px;
-                padding: 8px 20px 18px;
-                border-top: 1px solid var(--border);
-            }
-
-            .mobile-menu a {
-                padding: 12px 4px;
-                color: var(--muted);
-                text-decoration: none;
-                border-bottom: 1px solid rgba(255,255,255,.05);
-                font-size: 14px;
-            }
-
-            .mobile-menu a:last-child {
-                border-bottom: 0;
-            }
-
-            .mobile-menu a:active,
-            .mobile-menu a:hover {
-                color: var(--blue);
-            }
-
-            .menu-toggle.active span:nth-child(1) {
-                transform: translateY(7px) rotate(45deg);
-            }
-
-            .menu-toggle.active span:nth-child(2) {
-                opacity: 0;
-            }
-
-            .menu-toggle.active span:nth-child(3) {
-                transform: translateY(-7px) rotate(-45deg);
-            }
-
-            .hero-content {
-                animation: heroIn 1s ease forwards;
-            }
-
-            .project {
-                padding: 25px;
-            }
-
-            .project:active {
-                transform: scale(.985);
-            }
-
-            .glass:hover,
-            .info-card:hover,
-            .certificate:hover,
-            .social:hover,
-            .contact-item:hover {
-                transform: none;
-            }
-        }
-
-        @media (max-width: 500px) {
-            .hero {
-                min-height: 92vh;
-                padding-top: 125px;
-            }
-
-            .hero h1 {
-                font-size: clamp(48px, 16vw, 68px);
-                letter-spacing: -3px;
-            }
-
-            .hero-badge {
-                font-size: 10px;
-                padding: 7px 13px;
-            }
-
-            .section-title {
-                font-size: 34px;
-            }
-
-            .section-description {
-                font-size: 14px;
-            }
-
-            .glass {
-                padding: 22px;
-            }
-
-            .contact-item p,
-            .contact-item a {
-                font-size: 13px;
-            }
-
-            .project-footer {
-                align-items: flex-end;
-            }
-
-            .project-tag {
-                max-width: calc(100% - 44px);
-                line-height: 1.5;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                animation-duration: .01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: .01ms !important;
-            }
-        }
-
-    </style>
-
-    <!-- Google / Search structured data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "name": "Thallam Siddhu | Official Portfolio",
-        "url": "https://thallam-siddhu.github.io/thallam-siddhu/",
-        "mainEntity": {
-            "@type": "Person",
-            "name": "Thallam Siddhu",
-            "jobTitle": "Computer Science and Engineering Student",
-            "url": "https://thallam-siddhu.github.io/thallam-siddhu/",
-            "sameAs": [
-                "https://www.instagram.com/thallamsiddhu?stkn=bW9ncDlyNzl5ZjFo",
-                "https://in.linkedin.com/in/thallam-siddhu-952b63326",
-                "https://youtube.com/@thallamsiddhureddy",
-                "https://www.facebook.com/share/18Kkw45LYr/"
-            ]
-        }
-    }
-    </script>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thallam Siddhu — Software Developer & Computer Science and Engineering Student. Official personal portfolio showcasing web applications, full-stack systems, and software projects." />
+  <meta name="keywords" content="Thallam Siddhu, Software Developer, TS Official Portfolio, Python, JavaScript, FastAPI, Flask, Full-Stack Developer" />
+  <meta name="author" content="Thallam Siddhu" />
+  <title>Thallam Siddhu | Software Developer — TS Official Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress"></div>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
+  <!-- Subtle Technical Grid & Ambient Glows -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
 
-<nav>
+  <!-- Navigation Header -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Thallam Siddhu Home">
+        <svg class="ts-lettermark" width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TS Logo">
+          <rect x="1.5" y="1.5" width="41" height="41" rx="10" fill="url(#ts_bg)" stroke="url(#ts_border)" stroke-width="1.5"/>
+          <path d="M10 15H22V18.2H17.7V30H14.3V18.2H10V15Z" fill="#F8FAFC"/>
+          <path d="M24.2 25.4H27.4C27.6 26.8 28.8 27.5 30.6 27.5C32.3 27.5 33.4 26.8 33.4 25.7C33.4 24.7 32.6 24.2 30.6 23.8L28.7 23.4C25.9 22.8 24.5 21.4 24.5 19.1C24.5 16.4 26.9 14.7 30.4 14.7C33.9 14.7 36.2 16.4 36.4 19.2H33.2C33 18 32 17.3 30.4 17.3C28.8 17.3 27.8 18 27.8 19C27.8 19.9 28.6 20.4 30.5 20.8L32.4 21.2C35.4 21.8 36.8 23.1 36.8 25.5C36.8 28.4 34.3 30.2 30.5 30.2C26.7 30.2 24.4 28.3 24.2 25.4Z" fill="#38BDF8"/>
+          <defs>
+            <linearGradient id="ts_bg" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0F172A"/>
+              <stop offset="1" stop-color="#070D1F"/>
+            </linearGradient>
+            <linearGradient id="ts_border" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#38BDF8"/>
+              <stop offset="1" stop-color="#1D4ED8"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">THALLAM SIDDHU</span>
+          <span class="brand-sub">TS Official</span>
+        </div>
+      </a>
 
-    <div class="nav-container">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
 
-        <a href="#home"
-           class="logo-link"
-           aria-label="Thallam Siddhu Home">
-
-            <img
-                src="logo.png"
-                alt="Thallam Siddhu logo"
-                class="logo">
-
-        </a>
-
-        <ul class="nav-links">
-
-            <li>
-                <a href="#about">About</a>
-            </li>
-
-            <li>
-                <a href="#education">Education</a>
-            </li>
-
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-
-            <li>
-                <a href="#certificates">Certificates</a>
-            </li>
-
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Connect</a></li>
         </ul>
-
-        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
+      </nav>
     </div>
+  </header>
 
-    <div class="mobile-menu">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#contact">Contact</a>
-    </div>
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge animate-fade-up" style="--delay: 0.05s">
+            <span class="status-dot"></span>
+            <span>B.E. Computer Science &amp; Engineering • 2024–2028</span>
+          </div>
 
-</nav>
+          <h1 class="hero-title animate-fade-up" style="--delay: 0.12s">THALLAM SIDDHU</h1>
+          <p class="hero-subtitle animate-fade-up" style="--delay: 0.2s">
+            Software Developer <span class="divider">|</span> <span id="typed-role" class="typed-highlight">Technology Enthusiast</span><span class="cursor-blink">|</span>
+          </p>
+          <p class="hero-tagline animate-fade-up" style="--delay: 0.28s">
+            "Turning ideas into practical digital solutions."
+          </p>
+          <p class="hero-description animate-fade-up" style="--delay: 0.35s">
+            I am Thallam Siddhu, a passionate Computer Science and Engineering student interested in software development, web technologies, and practical problem-solving. I enjoy transforming ideas into useful digital products and building applications that solve real-world problems.
+          </p>
 
-
-<!-- =========================
-     HERO
-========================= -->
-
-<header class="hero" id="home">
-
-    <div class="hero-content">
-
-        <div class="hero-badge">
-            Official Portfolio
-        </div>
-
-        <h1>
-            <span>Thallam</span>
-            <span>Siddhu</span>
-        </h1>
-
-        <p class="hero-title">
-            Computer Science & Engineering Student
-        </p>
-
-        <p class="hero-description">
-            Building practical software projects, learning modern technologies,
-            and developing solutions with Python, Flask and web technologies.
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="#projects" class="button">
-                Explore Projects
+          <div class="hero-actions animate-fade-up" style="--delay: 0.42s">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
-
-            <a href="#contact" class="button secondary">
-                Contact Me
+            <a href="#contact" class="btn btn-secondary">Contact</a>
+            <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
             </a>
-
+          </div>
         </div>
 
-    </div>
-
-</header>
-
-
-<!-- =========================
-     ABOUT
-========================= -->
-
-<section id="about" class="reveal">
-
-    <div class="section-label">
-        About
-    </div>
-
-    <h2 class="section-title">
-        About Me
-    </h2>
-
-    <div class="section-line"></div>
-
-    <p class="section-description">
-        A Computer Science and Engineering student focused on software
-        development, practical projects and continuous technical learning.
-    </p>
-
-    <div class="glass">
-
-        <p>
-            I am <strong>Thallam Siddhu</strong>, a Computer Science and
-            Engineering student interested in software engineering and
-            application development.
-        </p>
-
-        <br>
-
-        <p>
-            I enjoy building practical applications and learning technologies
-            by creating real projects. My current technical journey includes
-            Python, Flask, HTML, CSS, JavaScript, SQLite, Git, GitHub and DSA.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     EDUCATION
-========================= -->
-
-<section id="education" class="reveal">
-
-    <div class="section-label">
-        Education
-    </div>
-
-    <h2 class="section-title">
-        Academic Journey
-    </h2>
-
-    <div class="section-line"></div>
-
-    <div class="info-grid">
-
-        <div class="info-card">
-
-            <span>Degree</span>
-
-            <strong>
-                B.E. Computer Science and Engineering
-            </strong>
-
-        </div>
-
-        <div class="info-card">
-
-            <span>College</span>
-
-            <strong>
-                Dhaanish Ahmed College of Engineering
-            </strong>
-
-        </div>
-
-        <div class="info-card">
-
-            <span>Current Status</span>
-
-            <strong>
-                3rd Year CSE Student
-            </strong>
-
-        </div>
-
-        <div class="info-card">
-
-            <span>Career Goal</span>
-
-            <strong>
-                Software Engineer
-            </strong>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     SKILLS
-========================= -->
-
-<section id="skills" class="reveal">
-
-    <div class="section-label">
-        Technologies
-    </div>
-
-    <h2 class="section-title">
-        Skills & Tools
-    </h2>
-
-    <div class="section-line"></div>
-
-    <p class="section-description">
-        Technologies and tools I am learning and using in my projects.
-    </p>
-
-    <div class="skills">
-
-        <span class="skill">Python</span>
-        <span class="skill">Flask</span>
-        <span class="skill">HTML</span>
-        <span class="skill">CSS</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">SQLite</span>
-        <span class="skill">Git</span>
-        <span class="skill">GitHub</span>
-        <span class="skill">DSA</span>
-        <span class="skill">REST APIs</span>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     PROJECTS
-========================= -->
-
-<section id="projects" class="reveal">
-
-    <div class="section-label">
-        Portfolio
-    </div>
-
-    <h2 class="section-title">
-        Projects
-    </h2>
-
-    <div class="section-line"></div>
-
-    <p class="section-description">
-        Practical applications developed while learning and exploring
-        software engineering.
-    </p>
-
-    <div class="projects">
-
-        <a class="project project-link" href="https://thallam-siddhu.github.io/passwordvault/" target="_blank" rel="noopener noreferrer">
-            <div class="project-number">PROJECT 01</div>
-            <div class="project-icon">🔐</div>
-            <h3>PasswordVault</h3>
-            <p>A password management application built with Flask and SQLite for storing and managing account credentials.</p>
-            <div class="project-footer">
-                <span class="project-tag">Python • Flask • SQLite</span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
+        <!-- CSS-Generated Interactive Developer Workspace Visual -->
+        <div class="hero-visual animate-fade-up" style="--delay: 0.25s">
+          <div class="dev-workspace spotlight-card">
+            <div class="workspace-header">
+              <div class="window-controls">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="window-title">siddhu_profile.py</span>
+              <span class="window-badge">TS Official</span>
             </div>
-        </a>
+            <div class="workspace-body">
+              <pre class="code-block"><code><span class="kw">class</span> <span class="cls">SoftwareDeveloper</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="param">self</span>):
+        <span class="param">self</span>.name = <span class="str">"Thallam Siddhu"</span>
+        <span class="param">self</span>.brand = <span class="str">"TS Digital Services"</span>
+        <span class="param">self</span>.degree = <span class="str">"B.E. CSE (2024–2028)"</span>
+        <span class="param">self</span>.cgpa = <span class="num">8.45</span>
+        <span class="param">self</span>.location = <span class="str">"India"</span>
 
-        <a class="project project-link" href="https://thallam-siddhu.github.io/hostel-management-system/" target="_blank" rel="noopener noreferrer">
-            <div class="project-number">PROJECT 02</div>
-            <div class="project-icon">🏠</div>
-            <h3>Hostel Management System</h3>
-            <p>A web-based hostel management platform for student records, rooms, outing requests, mess information and administration.</p>
-            <div class="project-footer">
-                <span class="project-tag">Flask • SQLite • Web</span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
+    <span class="kw">def</span> <span class="fn">core_stack</span>(<span class="param">self</span>):
+        <span class="kw">return</span> [
+            <span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Java"</span>,
+            <span class="str">"FastAPI"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>
+        ]</code></pre>
             </div>
-        </a>
-
-        <a class="project project-link" href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <div class="project-number">PROJECT 03</div>
-            <div class="project-icon">☁️</div>
-            <h3>Smart Weather</h3>
-            <p>A location-based weather application designed to display weather information using APIs and an interactive interface.</p>
-            <div class="project-footer">
-                <span class="project-tag">Flask • API • JavaScript</span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
+            <div class="workspace-footer">
+              <div class="metric-chip">
+                <span class="metric-label">Current CGPA</span>
+                <span class="metric-val">8.45 / 10</span>
+              </div>
+              <div class="metric-chip">
+                <span class="metric-label">Live Applications</span>
+                <span class="metric-val">7 Built</span>
+              </div>
             </div>
-        </a>
-    </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
-
-
-<!-- =========================
-     EXPERIENCE
-========================= -->
-
-<section id="experience" class="reveal">
-
-    <div class="section-label">
-        Experience
-    </div>
-
-    <h2 class="section-title">
-        Experience & Learning
-    </h2>
-
-    <div class="section-line"></div>
-
-    <div class="timeline">
-
-        <div class="timeline-item">
-
-            <h3>
-                Software Development Learning
-            </h3>
-
-            <p>
-                Building Python and Flask applications while developing
-                practical understanding of web development and databases.
-            </p>
-
+    <!-- About & Professional Interests Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Overview</span>
+          <h2 class="section-title">About &amp; Career Focus</h2>
+          <p class="section-subtitle">Engineering practical software applications with clean architecture and continuous self-improvement.</p>
         </div>
 
-
-        <div class="timeline-item">
-
-            <h3>
-                Programming & DSA
-            </h3>
-
+        <div class="about-grid">
+          <div class="glass-card spotlight-card about-narrative reveal">
+            <h3>Developer Background</h3>
             <p>
-                Currently developing programming fundamentals and
-                problem-solving skills through Data Structures and Algorithms.
+              I am currently pursuing my <strong>Bachelor of Engineering in Computer Science and Engineering</strong> at <strong>Dhaanish Ahmed College of Engineering (Autonomous)</strong> (2024–2028), maintaining a current CGPA of <strong>8.45</strong>.
+            </p>
+            <p>
+              I continuously improve my programming, development, and problem-solving skills through practical projects and independent learning. From browser-based multi-language code execution environments to encrypted credential vaults and unified web platforms, I focus on building software that people can rely on every day.
             </p>
 
-        </div>
-
-
-        <div class="timeline-item">
-
-            <h3>
-                Technical Projects
-            </h3>
-
-            <p>
-                Creating real-world academic and personal software projects
-                to strengthen development skills.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     CERTIFICATES
-========================= -->
-
-<section id="certificates" class="reveal">
-
-    <div class="section-label">
-        Credentials
-    </div>
-
-    <h2 class="section-title">
-        Certificates
-    </h2>
-
-    <div class="section-line"></div>
-
-    <div class="certificates">
-
-        <a
-            class="certificate certificate-link"
-            href="https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs69/Course/NPTEL25CS69S74320144404463129.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open NPTEL The Joy of Computing using Python certificate">
-
-            <div class="certificate-label">
-                NPTEL
+            <div class="objective-box">
+              <h4>Career Objective</h4>
+              <p>
+                To grow as a professional software developer by building practical applications, improving technical expertise, solving real-world problems, and contributing to innovative software development projects.
+              </p>
             </div>
+          </div>
 
-            <h3>
-                The Joy of Computing using Python
-            </h3>
+          <div class="glass-card spotlight-card interests-card reveal" style="--delay: 0.12s">
+            <h3>Professional Interests</h3>
+            <p class="interests-note">Core areas of continuous study and hands-on exploration:</p>
+            <ul class="interests-list">
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Software Development</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Full-Stack Web Development</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Python Development</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Artificial Intelligence</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Educational Technology</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Real-World Problem Solving</span>
+              </li>
+              <li>
+                <span class="interest-icon">◆</span>
+                <span>Building Useful Digital Products</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <p>
-                NPTEL certification — Score: 54
-            </p>
-
-            <span class="certificate-action" aria-hidden="true">View Certificate ↗</span>
-
-        </a>
-
-        <a
-            class="certificate certificate-link"
-            href="https://codtechlearning.com/api/certificates/verify-standalone/5B4886E7C7575A34"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open CODTECH internship certificate verification">
-
-            <div class="certificate-label">
-                CODTECH
-            </div>
-
-            <h3>
-                Internship Certificate
-            </h3>
-
-            <p>
-                Internship certification issued by CODTECH.
-            </p>
-
-            <span class="certificate-action" aria-hidden="true">Verify Certificate ↗</span>
-
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     SOCIAL
-========================= -->
-
-<section id="social" class="reveal">
-
-    <div class="section-label">
-        Connect
-    </div>
-
-    <h2 class="section-title">
-        Find Me Online
-    </h2>
-
-    <div class="section-line"></div>
-
-    <div class="socials">
-
-
-        <a
-            href="https://www.instagram.com/thallamsiddhu?stkn=bW9ncDlyNzl5ZjFo"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="social">
-
-            <strong>
-                Instagram
-            </strong>
-
-            <span>
-                @thallamsiddhu
-            </span>
-
-        </a>
-
-
-        <a
-            href="https://in.linkedin.com/in/thallam-siddhu-952b63326"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="social">
-
-            <strong>
-                LinkedIn
-            </strong>
-
-            <span>
-                Thallam Siddhu
-            </span>
-
-        </a>
-
-
-        <a
-            href="https://youtube.com/@thallamsiddhureddy"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="social">
-
-            <strong>
-                YouTube
-            </strong>
-
-            <span>
-                Thallam Siddhu Reddy
-            </span>
-
-        </a>
-
-
-        <a
-            href="https://www.facebook.com/share/18Kkw45LYr/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="social">
-
-            <strong>
-                Facebook
-            </strong>
-
-            <span>
-                Thallam Siddhu
-            </span>
-
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     CONTACT
-========================= -->
-
-<section id="contact" class="reveal">
-
-    <div class="section-label">
-        Contact
-    </div>
-
-    <h2 class="section-title">
-        Get in Touch
-    </h2>
-
-    <div class="section-line"></div>
-
-    <div class="contact-box">
-
-
-        <div class="contact-item">
-
-            <span>
-                Name
-            </span>
-
-            <p>
-                Thallam Siddhu
-            </p>
-
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Languages, frameworks, databases, and engineering tools used across my software projects.</p>
         </div>
 
+        <div class="skills-grid">
+          <div class="glass-card spotlight-card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">Java</span>
+            </div>
+          </div>
 
-        <div class="contact-item">
+          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.08s">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">Responsive Web Design</span>
+            </div>
+          </div>
 
-            <span>
-                Location
-            </span>
+          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.16s">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </div>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Flask</span>
+              <span class="skill-pill">FastAPI</span>
+            </div>
+          </div>
 
-            <a href="https://maps.app.goo.gl/DpY1qPCiFP76zst99" target="_blank" rel="noopener noreferrer" class="address-link">
-                JPGM+8J2, Srikalahasti - Pichatur Rd, Timmasamudram, Andhra Pradesh 517643
+          <div class="glass-card spotlight-card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">SQLite</span>
+            </div>
+          </div>
+
+          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.08s">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <h3>Development Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">Visual Studio Code</span>
+            </div>
+          </div>
+
+          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.16s">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <h3>Engineering Focus</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">API Integration</span>
+              <span class="skill-pill">Full-Stack Development</span>
+              <span class="skill-pill">Software Development</span>
+              <span class="skill-pill">Problem Solving</span>
+              <span class="skill-pill">Application Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Portfolio</span>
+          <h2 class="section-title">Featured Software Projects</h2>
+          <p class="section-subtitle">Real-world web applications, developer tools, and full-stack platforms built and deployed.</p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (7)</button>
+          <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack &amp; Backend</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Frontend</button>
+          <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security &amp; Management</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: Easy Compiler -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack web">
+            <div class="project-preview preview-compiler" aria-hidden="true">
+              <div class="preview-topbar">
+                <span>main.py — Monaco Editor</span>
+                <div class="preview-controls">
+                  <span class="ctrl run">Run</span>
+                  <span class="ctrl stop">Stop</span>
+                  <span class="ctrl clear">Clear</span>
+                </div>
+              </div>
+              <div class="preview-split">
+                <div class="preview-pane">
+                  <code>def solve(n):</code>
+                  <code>&nbsp;&nbsp;return n * n</code>
+                  <code>print(solve(8))</code>
+                </div>
+                <div class="preview-output">
+                  <span class="out-label">OUTPUT</span>
+                  <code>&gt; 64</code>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Software Development / Online Compiler</div>
+                <div class="project-links">
+                  <a href="https://easy-compiler.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu/easy-compiler" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Easy Compiler</h3>
+              <p class="project-desc">
+                Easy Compiler is a browser-based coding platform that allows users to write and execute programs using multiple programming languages.
+              </p>
+              <ul class="project-features">
+                <li>Online code editor with Monaco Editor integration</li>
+                <li>Multiple programming language support &amp; execution output</li>
+                <li>Run, Stop, and Clear controls with structured error handling</li>
+              </ul>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Monaco Editor</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Smart Weather -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+            <div class="project-preview preview-weather" aria-hidden="true">
+              <div class="weather-widget">
+                <div class="weather-main">
+                  <span class="weather-temp">28°C</span>
+                  <span class="weather-cond">Partly Cloudy • Live Forecast</span>
+                </div>
+                <div class="weather-bars">
+                  <div class="w-pill"><span>12:00</span><strong>29°</strong></div>
+                  <div class="w-pill"><span>15:00</span><strong>30°</strong></div>
+                  <div class="w-pill"><span>18:00</span><strong>26°</strong></div>
+                  <div class="w-pill"><span>21:00</span><strong>24°</strong></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Weather Application</div>
+                <div class="project-links">
+                  <a href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu/smart-weather" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Smart Weather</h3>
+              <p class="project-desc">
+                A modern weather application providing weather information and forecasts through a responsive interface.
+              </p>
+              <ul class="project-features">
+                <li>Current &amp; location-based weather details</li>
+                <li>Hourly and weekly forecast views</li>
+                <li>Interactive map integration across responsive viewports</li>
+              </ul>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Weather APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Calculator Pro -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+            <div class="project-preview preview-calc" aria-hidden="true">
+              <div class="calc-mockup">
+                <div class="calc-screen">
+                  <span class="calc-expr">128 × 16</span>
+                  <span class="calc-res">2,048</span>
+                </div>
+                <div class="calc-keys">
+                  <span>7</span><span>8</span><span>9</span><span class="op">÷</span>
+                  <span>4</span><span>5</span><span>6</span><span class="op">×</span>
+                  <span>1</span><span>2</span><span>3</span><span class="op">−</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Productivity Application</div>
+                <div class="project-links">
+                  <a href="https://calculatorproject-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Calculator Pro</h3>
+              <p class="project-desc">
+                A modern calculator application designed to provide a clean and convenient calculation experience.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Student Hub -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack">
+            <div class="project-preview preview-hub" aria-hidden="true">
+              <div class="hub-mockup">
+                <div class="hub-header">Student Hub Portal</div>
+                <div class="hub-cards">
+                  <div class="hub-item">Academic Services</div>
+                  <div class="hub-item">Learning Resources</div>
+                  <div class="hub-item">Activity Tracker</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Educational Platform</div>
+                <div class="project-links">
+                  <a href="https://student-hub-psi-self.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Student Hub</h3>
+              <p class="project-desc">
+                Student Hub is an educational platform designed to bring useful student services, learning resources, and educational information together, helping students access services and organize academic activities.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>SQLite</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: PasswordVault -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack security">
+            <div class="project-preview preview-vault" aria-hidden="true">
+              <div class="vault-mockup">
+                <div class="vault-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  <span>Encrypted Credential Store</span>
+                </div>
+                <div class="vault-rows">
+                  <div class="v-row"><span>Auth</span><code>Email OTP Verified</code></div>
+                  <div class="v-row"><span>Cipher</span><code>••••••••••••</code></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Password Management / Security Application</div>
+                <div class="project-links">
+                  <a href="https://github.com/thallam-siddhu/passwordvault" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">PasswordVault</h3>
+              <p class="project-desc">
+                PasswordVault is a password management application designed to securely store and manage user credentials.
+              </p>
+              <ul class="project-features">
+                <li>User registration, login authentication, and Email OTP verification</li>
+                <li>Encryption-focused password storage and credential management</li>
+              </ul>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Cryptography</span>
+                <span>SQLite</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Hostel Management System -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack security">
+            <div class="project-preview preview-hostel" aria-hidden="true">
+              <div class="hostel-mockup">
+                <div class="hostel-top">Hostel Operations Dashboard</div>
+                <div class="hostel-grid">
+                  <div class="h-box"><span>Room Allocation</span><strong>Active</strong></div>
+                  <div class="h-box"><span>Student Records</span><strong>Synced</strong></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Management Application</div>
+                <div class="project-links">
+                  <a href="https://hostel-management-system-n82f.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu/hostel-management-system" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">Hostel Management System</h3>
+              <p class="project-desc">
+                A web-based hostel management application designed to organize hostel information, room management, and student-related operations.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Database</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: TS Digital Services -->
+          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+            <div class="project-preview preview-ts" aria-hidden="true">
+              <div class="ts-hub-mockup">
+                <div class="ts-hub-title">TS Digital Services Ecosystem</div>
+                <div class="ts-hub-pills">
+                  <span>Smart Weather</span>
+                  <span>Calculator Pro</span>
+                  <span>Easy Compiler</span>
+                  <span>Student Hub</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <div class="project-category">Digital Services Platform</div>
+                <div class="project-links">
+                  <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                    <span>Live</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <a href="https://github.com/thallam-siddhu/TS-Digital-Services" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <h3 class="project-title">TS Digital Services</h3>
+              <p class="project-desc">
+                TS Digital Services is a digital platform that brings multiple useful web applications and tools together under one brand, including Smart Weather, Calculator Pro, Easy Compiler, and Student Hub.
+              </p>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Web Development</span>
+                <span>Vercel</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Academics</span>
+          <h2 class="section-title">Education Journey</h2>
+          <p class="section-subtitle">Academic milestones and semester-by-semester engineering performance.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Bachelor's Degree -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card spotlight-card timeline-content">
+              <div class="timeline-top">
+                <span class="timeline-period">2024 – 2028</span>
+                <span class="timeline-badge">Current CGPA: 8.45</span>
+              </div>
+              <h3>Bachelor of Engineering (B.E.) — Computer Science and Engineering</h3>
+              <p class="timeline-institution">Dhaanish Ahmed College of Engineering (Autonomous)</p>
+
+              <div class="semester-grid">
+                <div class="sem-box">
+                  <span class="sem-label">Semester 1</span>
+                  <strong class="sem-score">8.40</strong>
+                </div>
+                <div class="sem-box">
+                  <span class="sem-label">Semester 2</span>
+                  <strong class="sem-score">8.27</strong>
+                </div>
+                <div class="sem-box">
+                  <span class="sem-label">Semester 3</span>
+                  <strong class="sem-score">8.47</strong>
+                </div>
+                <div class="sem-box">
+                  <span class="sem-label">Semester 4</span>
+                  <strong class="sem-score">8.34</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intermediate Education -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card spotlight-card timeline-content">
+              <div class="timeline-top">
+                <span class="timeline-period">2023 – 2024</span>
+                <span class="timeline-badge">Marks: 642 / 1000</span>
+              </div>
+              <h3>Intermediate Education</h3>
+              <p class="timeline-institution">Rayalaseema Junior College, Srikalahasti</p>
+            </div>
+          </div>
+
+          <!-- Secondary School Education -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card spotlight-card timeline-content">
+              <div class="timeline-top">
+                <span class="timeline-period">2022</span>
+                <span class="timeline-badge">Marks: 414 / 600</span>
+              </div>
+              <h3>Secondary School Education</h3>
+              <p class="timeline-institution">ZPHS Ragigunta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Verified academic coursework and technical internship credentials.</p>
+        </div>
+
+        <div class="cert-grid">
+          <div class="glass-card spotlight-card cert-card reveal">
+            <div class="cert-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </div>
+            <div class="cert-details">
+              <span class="cert-provider">NPTEL</span>
+              <h3>The Joy of Computing Using Python</h3>
+              <p class="cert-meta">Score Achieved: <strong>54</strong></p>
+            </div>
+          </div>
+
+          <div class="glass-card spotlight-card cert-card reveal" style="--delay: 0.1s">
+            <div class="cert-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <div class="cert-details">
+              <span class="cert-provider">CODTECH</span>
+              <h3>Internship Certificate</h3>
+              <p class="cert-meta">Verified Software Development Internship</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card spotlight-card contact-banner reveal">
+          <div class="contact-info">
+            <span class="section-kicker">06 / Connect</span>
+            <h2>Let's Build Practical Software Together</h2>
+            <p>
+              Explore my repositories, inspect source code, or visit TS Digital Services to try my deployed web applications.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub (@thallam-siddhu)</span>
             </a>
-
-        </div>
-
-
-        <div class="contact-item">
-
-            <span>
-                Email
-            </span>
-
-            <a href="mailto:thallamsiddhureddy@gmail.com">
-                thallamsiddhureddy@gmail.com
+            <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>TS Digital Services</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
             </a>
-
+          </div>
         </div>
+      </div>
+    </section>
+  </main>
 
-
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="footer-ts">TS</span>
+        <span>Thallam Siddhu Official</span>
+      </div>
+      <p class="footer-credit">
+        Developed by Thallam Siddhu | <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer">TS Digital Services</a>
+      </p>
     </div>
+  </footer>
 
-</section>
-
-
-<!-- =========================
-     FOOTER
-========================= -->
-
-<footer>
-
-    © 2026
-    <strong>Thallam Siddhu</strong>.
-    All rights reserved.
-
-</footer>
-
-
-<!-- =========================
-     ANIMATION SCRIPT
-========================= -->
-
-<script>
-
-    const revealElements = document.querySelectorAll(".reveal");
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("show");
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.12 });
-
-    revealElements.forEach((element) => observer.observe(element));
-
-    const menuToggle = document.querySelector(".menu-toggle");
-    const mobileMenu = document.querySelector(".mobile-menu");
-
-    menuToggle?.addEventListener("click", () => {
-        const isOpen = mobileMenu.classList.toggle("open");
-        menuToggle.classList.toggle("active", isOpen);
-        menuToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    document.querySelectorAll(".mobile-menu a").forEach((link) => {
-        link.addEventListener("click", () => {
-            mobileMenu.classList.remove("open");
-            menuToggle.classList.remove("active");
-            menuToggle.setAttribute("aria-expanded", "false");
-        });
-    });
-
-    document.querySelectorAll(".projects .project").forEach((card, index) => {
-        card.style.transitionDelay = `${index * 70}ms`;
-    });
-
-</script>
-
+  <script src="script.js"></script>
 </body>
 </html>
