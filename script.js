@@ -1,5 +1,6 @@
 /**
- * THALLAM SIDDHU OFFICIAL PORTFOLIO — ANIMATIONS, SPOTLIGHT & NAVIGATION
+ * THALLAM SIDDHU OFFICIAL PORTFOLIO
+ * Interactive Spotlight, Desktop 3D Card Tilt, Scroll Choreography & Mobile Drawer
  */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -7,54 +8,58 @@ document.addEventListener("DOMContentLoaded", () => {
   const scrollProgress = document.getElementById("scroll-progress");
   const navToggle = document.getElementById("nav-toggle");
   const navMenu = document.getElementById("nav-menu");
+  const navBackdrop = document.getElementById("nav-backdrop");
   const navLinks = document.querySelectorAll(".nav-link");
   const sections = document.querySelectorAll("section[id]");
 
-  // 1. Mobile Navigation Drawer Toggle
+  // 1. Mobile Navigation Drawer & Backdrop
+  const setMenuState = (open) => {
+    if (!navMenu || !navToggle) return;
+    navMenu.classList.toggle("open", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("menu-open", open);
+    if (navBackdrop) {
+      navBackdrop.classList.toggle("visible", open);
+    }
+  };
+
   if (navToggle && navMenu) {
     navToggle.addEventListener("click", () => {
-      const isOpen = navMenu.classList.toggle("open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
+      const isOpen = !navMenu.classList.contains("open");
+      setMenuState(isOpen);
     });
 
     navLinks.forEach((link) => {
-      link.addEventListener("click", () => {
-        navMenu.classList.remove("open");
-        navToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", () => setMenuState(false));
     });
 
-    // Close mobile menu when clicking outside
-    document.addEventListener("click", (e) => {
-      if (
-        navMenu.classList.contains("open") &&
-        !navMenu.contains(e.target) &&
-        !navToggle.contains(e.target)
-      ) {
-        navMenu.classList.remove("open");
-        navToggle.setAttribute("aria-expanded", "false");
+    if (navBackdrop) {
+      navBackdrop.addEventListener("click", () => setMenuState(false));
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && navMenu.classList.contains("open")) {
+        setMenuState(false);
       }
     });
   }
 
-  // 2. Scroll Progress Bar, Sticky Header & Active Section Spy
+  // 2. Scroll Progress Bar, Header Blur & Active Section Spy
   const handleScroll = () => {
     const scrollTop = window.scrollY;
     const docHeight =
       document.documentElement.scrollHeight - document.documentElement.clientHeight;
 
     if (scrollProgress && docHeight > 0) {
-      const progress = (scrollTop / docHeight) * 100;
+      const progress = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
       scrollProgress.style.width = `${progress}%`;
     }
 
-    if (scrollTop > 20) {
-      header.classList.add("scrolled");
-    } else {
-      header.classList.remove("scrolled");
+    if (header) {
+      header.classList.toggle("scrolled", scrollTop > 20);
     }
 
-    const scrollPosition = scrollTop + 140;
+    const scrollPosition = scrollTop + 145;
     sections.forEach((section) => {
       const top = section.offsetTop;
       const height = section.offsetHeight;
@@ -62,10 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (scrollPosition >= top && scrollPosition < top + height) {
         navLinks.forEach((link) => {
-          link.classList.remove("active");
-          if (link.getAttribute("href") === `#${id}`) {
-            link.classList.add("active");
-          }
+          link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
         });
       }
     });
@@ -74,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", handleScroll, { passive: true });
   handleScroll();
 
-  // 3. Subtle Hero Role Typewriter Cycle
+  // 3. Hero Role Typewriter Cycle
   const typedEl = document.getElementById("typed-role");
   const roles = [
     "Technology Enthusiast",
@@ -99,7 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
         typedEl.textContent = currentWord.substring(0, charIdx);
       }
 
-      let delay = isDeleting ? 45 : 85;
+      let delay = isDeleting ? 42 : 82;
 
       if (!isDeleting && charIdx === currentWord.length) {
         delay = 2200;
@@ -107,7 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } else if (isDeleting && charIdx === 0) {
         isDeleting = false;
         roleIdx = (roleIdx + 1) % roles.length;
-        delay = 350;
+        delay = 360;
       }
 
       setTimeout(typeLoop, delay);
@@ -119,7 +121,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 2400);
   }
 
-  // 4. Interactive Mouse Spotlight & Subtle Tilt on Glass Cards (Desktop)
+  // 4. Cursor Spotlight & Subtle 3D Tilt on Pointer Devices (Desktop/Laptop)
+  const isFinePointer = window.matchMedia("(pointer: fine)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   const spotlightCards = document.querySelectorAll(".spotlight-card");
   spotlightCards.forEach((card) => {
     card.addEventListener("mousemove", (e) => {
@@ -128,6 +133,20 @@ document.addEventListener("DOMContentLoaded", () => {
       const y = e.clientY - rect.top;
       card.style.setProperty("--mouse-x", `${x}px`);
       card.style.setProperty("--mouse-y", `${y}px`);
+
+      if (isFinePointer && !prefersReducedMotion && card.classList.contains("tilt-card")) {
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -2.2;
+        const rotateY = ((x - centerX) / centerX) * 2.2;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-5px)`;
+      }
+    });
+
+    card.addEventListener("mouseleave", () => {
+      if (card.classList.contains("tilt-card")) {
+        card.style.transform = "";
+      }
     });
   });
 
@@ -170,7 +189,8 @@ document.addEventListener("DOMContentLoaded", () => {
       button.classList.add("active");
       button.setAttribute("aria-selected", "true");
 
-      projectCards.forEach((card, index) => {
+      let visibleIndex = 0;
+      projectCards.forEach((card) => {
         const categories = card.getAttribute("data-category") || "";
         const matches =
           selectedFilter === "all" ||
@@ -178,7 +198,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (matches) {
           card.classList.remove("hidden");
-          card.style.animation = `fadeInCard 0.42s cubic-bezier(0.22, 1, 0.36, 1) ${index * 0.04}s forwards`;
+          card.style.animation = `fadeInCard 0.45s cubic-bezier(0.16, 1, 0.3, 1) ${visibleIndex * 0.05}s forwards`;
+          visibleIndex++;
         } else {
           card.classList.add("hidden");
         }
@@ -193,7 +214,7 @@ styleSheet.textContent = `
   @keyframes fadeInCard {
     from {
       opacity: 0;
-      transform: translateY(16px) scale(0.98);
+      transform: translateY(18px) scale(0.98);
     }
     to {
       opacity: 1;
