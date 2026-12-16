@@ -6,37 +6,47 @@
   <meta name="description" content="Thallam Siddhu — Software Developer & Computer Science and Engineering Student. Official personal portfolio showcasing web applications, full-stack systems, and software projects." />
   <meta name="keywords" content="Thallam Siddhu, Software Developer, TS Official Portfolio, Python, JavaScript, FastAPI, Flask, Full-Stack Developer" />
   <meta name="author" content="Thallam Siddhu" />
+  <meta name="theme-color" content="#05070c" />
   <title>Thallam Siddhu | Software Developer — TS Official Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scroll-progress"></div>
 
-  <!-- Subtle Technical Grid & Ambient Glows -->
+  <!-- Ambient Background Layers -->
   <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
   <div class="bg-glow glow-1" aria-hidden="true"></div>
   <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-glow glow-3" aria-hidden="true"></div>
+
+  <!-- Mobile Drawer Backdrop -->
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="header">
     <div class="container nav-container">
       <a href="#home" class="brand-logo" aria-label="Thallam Siddhu Home">
         <svg class="ts-lettermark" width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TS Logo">
-          <rect x="1.5" y="1.5" width="41" height="41" rx="10" fill="url(#ts_bg)" stroke="url(#ts_border)" stroke-width="1.5"/>
+          <rect x="1.5" y="1.5" width="41" height="41" rx="11" fill="url(#ts_bg)" stroke="url(#ts_border)" stroke-width="1.5"/>
           <path d="M10 15H22V18.2H17.7V30H14.3V18.2H10V15Z" fill="#F8FAFC"/>
-          <path d="M24.2 25.4H27.4C27.6 26.8 28.8 27.5 30.6 27.5C32.3 27.5 33.4 26.8 33.4 25.7C33.4 24.7 32.6 24.2 30.6 23.8L28.7 23.4C25.9 22.8 24.5 21.4 24.5 19.1C24.5 16.4 26.9 14.7 30.4 14.7C33.9 14.7 36.2 16.4 36.4 19.2H33.2C33 18 32 17.3 30.4 17.3C28.8 17.3 27.8 18 27.8 19C27.8 19.9 28.6 20.4 30.5 20.8L32.4 21.2C35.4 21.8 36.8 23.1 36.8 25.5C36.8 28.4 34.3 30.2 30.5 30.2C26.7 30.2 24.4 28.3 24.2 25.4Z" fill="#38BDF8"/>
+          <path d="M24.2 25.4H27.4C27.6 26.8 28.8 27.5 30.6 27.5C32.3 27.5 33.4 26.8 33.4 25.7C33.4 24.7 32.6 24.2 30.6 23.8L28.7 23.4C25.9 22.8 24.5 21.4 24.5 19.1C24.5 16.4 26.9 14.7 30.4 14.7C33.9 14.7 36.2 16.4 36.4 19.2H33.2C33 18 32 17.3 30.4 17.3C28.8 17.3 27.8 18 27.8 19C27.8 19.9 28.6 20.4 30.5 20.8L32.4 21.2C35.4 21.8 36.8 23.1 36.8 25.5C36.8 28.4 34.3 30.2 30.5 30.2C26.7 30.2 24.4 28.3 24.2 25.4Z" fill="url(#ts_accent)"/>
           <defs>
             <linearGradient id="ts_bg" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
               <stop stop-color="#0F172A"/>
-              <stop offset="1" stop-color="#070D1F"/>
+              <stop offset="1" stop-color="#05070C"/>
             </linearGradient>
             <linearGradient id="ts_border" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#22D3EE"/>
+              <stop offset="1" stop-color="#6366F1"/>
+            </linearGradient>
+            <linearGradient id="ts_accent" x1="24" y1="14" x2="37" y2="30" gradientUnits="userSpaceOnUse">
               <stop stop-color="#38BDF8"/>
-              <stop offset="1" stop-color="#1D4ED8"/>
+              <stop offset="1" stop-color="#22D3EE"/>
             </linearGradient>
           </defs>
         </svg>
@@ -77,7 +87,7 @@
 
           <h1 class="hero-title animate-fade-up" style="--delay: 0.12s">THALLAM SIDDHU</h1>
           <p class="hero-subtitle animate-fade-up" style="--delay: 0.2s">
-            Software Developer <span class="divider">|</span> <span id="typed-role" class="typed-highlight">Technology Enthusiast</span><span class="cursor-blink">|</span>
+            Software Developer <span class="divider">/</span> <span id="typed-role" class="typed-highlight">Technology Enthusiast</span><span class="cursor-blink">_</span>
           </p>
           <p class="hero-tagline animate-fade-up" style="--delay: 0.28s">
             "Turning ideas into practical digital solutions."
@@ -99,9 +109,9 @@
           </div>
         </div>
 
-        <!-- CSS-Generated Interactive Developer Workspace Visual -->
+        <!-- Interactive Developer Workspace Visual -->
         <div class="hero-visual animate-fade-up" style="--delay: 0.25s">
-          <div class="dev-workspace spotlight-card">
+          <div class="dev-workspace spotlight-card tilt-card">
             <div class="workspace-header">
               <div class="window-controls">
                 <span class="dot red"></span>
@@ -112,19 +122,19 @@
               <span class="window-badge">TS Official</span>
             </div>
             <div class="workspace-body">
-              <pre class="code-block"><code><span class="kw">class</span> <span class="cls">SoftwareDeveloper</span>:
-    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="param">self</span>):
-        <span class="param">self</span>.name = <span class="str">"Thallam Siddhu"</span>
-        <span class="param">self</span>.brand = <span class="str">"TS Digital Services"</span>
-        <span class="param">self</span>.degree = <span class="str">"B.E. CSE (2024–2028)"</span>
-        <span class="param">self</span>.cgpa = <span class="num">8.45</span>
-        <span class="param">self</span>.location = <span class="str">"India"</span>
-
-    <span class="kw">def</span> <span class="fn">core_stack</span>(<span class="param">self</span>):
-        <span class="kw">return</span> [
-            <span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Java"</span>,
-            <span class="str">"FastAPI"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>
-        ]</code></pre>
+              <pre class="code-block"><code><span class="ln">1</span>  <span class="kw">class</span> <span class="cls">SoftwareDeveloper</span>:
+<span class="ln">2</span>      <span class="kw">def</span> <span class="fn">__init__</span>(<span class="param">self</span>):
+<span class="ln">3</span>          <span class="param">self</span>.name = <span class="str">"Thallam Siddhu"</span>
+<span class="ln">4</span>          <span class="param">self</span>.brand = <span class="str">"TS Digital Services"</span>
+<span class="ln">5</span>          <span class="param">self</span>.degree = <span class="str">"B.E. CSE (2024–2028)"</span>
+<span class="ln">6</span>          <span class="param">self</span>.cgpa = <span class="num">8.45</span>
+<span class="ln">7</span>          <span class="param">self</span>.location = <span class="str">"India"</span>
+<span class="ln">8</span>
+<span class="ln">9</span>      <span class="kw">def</span> <span class="fn">core_stack</span>(<span class="param">self</span>):
+<span class="ln">10</span>         <span class="kw">return</span> [
+<span class="ln">11</span>             <span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Java"</span>,
+<span class="ln">12</span>             <span class="str">"FastAPI"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>
+<span class="ln">13</span>         ]</code></pre>
             </div>
             <div class="workspace-footer">
               <div class="metric-chip">
@@ -172,34 +182,13 @@
             <h3>Professional Interests</h3>
             <p class="interests-note">Core areas of continuous study and hands-on exploration:</p>
             <ul class="interests-list">
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Software Development</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Full-Stack Web Development</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Python Development</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Artificial Intelligence</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Educational Technology</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Real-World Problem Solving</span>
-              </li>
-              <li>
-                <span class="interest-icon">◆</span>
-                <span>Building Useful Digital Products</span>
-              </li>
+              <li><span class="interest-icon">◆</span><span>Software Development</span></li>
+              <li><span class="interest-icon">◆</span><span>Full-Stack Web Development</span></li>
+              <li><span class="interest-icon">◆</span><span>Python Development</span></li>
+              <li><span class="interest-icon">◆</span><span>Artificial Intelligence</span></li>
+              <li><span class="interest-icon">◆</span><span>Educational Technology</span></li>
+              <li><span class="interest-icon">◆</span><span>Real-World Problem Solving</span></li>
+              <li><span class="interest-icon">◆</span><span>Building Useful Digital Products</span></li>
             </ul>
           </div>
         </div>
@@ -323,7 +312,7 @@
 
         <div class="projects-grid" id="projects-grid">
           <!-- Project 1: Easy Compiler -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack web">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack web">
             <div class="project-preview preview-compiler" aria-hidden="true">
               <div class="preview-topbar">
                 <span>main.py — Monaco Editor</span>
@@ -379,7 +368,7 @@
           </article>
 
           <!-- Project 2: Smart Weather -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
             <div class="project-preview preview-weather" aria-hidden="true">
               <div class="weather-widget">
                 <div class="weather-main">
@@ -426,7 +415,7 @@
           </article>
 
           <!-- Project 3: Calculator Pro -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
             <div class="project-preview preview-calc" aria-hidden="true">
               <div class="calc-mockup">
                 <div class="calc-screen">
@@ -466,7 +455,7 @@
           </article>
 
           <!-- Project 4: Student Hub -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack">
             <div class="project-preview preview-hub" aria-hidden="true">
               <div class="hub-mockup">
                 <div class="hub-header">Student Hub Portal</div>
@@ -506,7 +495,7 @@
           </article>
 
           <!-- Project 5: PasswordVault -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack security">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack security">
             <div class="project-preview preview-vault" aria-hidden="true">
               <div class="vault-mockup">
                 <div class="vault-badge">
@@ -549,7 +538,7 @@
           </article>
 
           <!-- Project 6: Hostel Management System -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="fullstack security">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack security">
             <div class="project-preview preview-hostel" aria-hidden="true">
               <div class="hostel-mockup">
                 <div class="hostel-top">Hostel Operations Dashboard</div>
@@ -588,7 +577,7 @@
           </article>
 
           <!-- Project 7: TS Digital Services -->
-          <article class="glass-card spotlight-card project-card reveal" data-category="web">
+          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
             <div class="project-preview preview-ts" aria-hidden="true">
               <div class="ts-hub-mockup">
                 <div class="ts-hub-title">TS Digital Services Ecosystem</div>
@@ -640,7 +629,6 @@
         </div>
 
         <div class="timeline">
-          <!-- Bachelor's Degree -->
           <div class="timeline-item reveal">
             <div class="timeline-marker"></div>
             <div class="glass-card spotlight-card timeline-content">
@@ -672,7 +660,6 @@
             </div>
           </div>
 
-          <!-- Intermediate Education -->
           <div class="timeline-item reveal">
             <div class="timeline-marker"></div>
             <div class="glass-card spotlight-card timeline-content">
@@ -685,7 +672,6 @@
             </div>
           </div>
 
-          <!-- Secondary School Education -->
           <div class="timeline-item reveal">
             <div class="timeline-marker"></div>
             <div class="glass-card spotlight-card timeline-content">
