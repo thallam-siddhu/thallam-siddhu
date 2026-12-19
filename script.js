@@ -490,19 +490,17 @@
       e.preventDefault();
 
       const name = document.getElementById('senderName').value.trim();
-      const senderEmail = document.getElementById('senderEmail').value.trim();
       const subject = document.getElementById('senderSubject').value.trim();
       const message = document.getElementById('senderMessage').value.trim();
 
-      if (!name || !senderEmail || !subject || !message) {
+      if (!name || !subject || !message) {
         formFeedback.style.color = '#1e3a8a';
         formFeedback.textContent = 'Please complete all fields before opening your email app.';
         return;
       }
 
       const body = [
-        'Name: ' + name,
-        'Email: ' + senderEmail,
+        'From: ' + name,
         '',
         message,
         '',
