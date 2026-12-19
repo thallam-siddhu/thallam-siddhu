@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thallam Siddhu – Resume | Software Developer</title>
+  <meta name="description" content="Official printable resume of Thallam Siddhu, Software Developer and Computer Science and Engineering student." />
+  <meta name="author" content="Thallam Siddhu" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3ETS%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --text: #334155;
+      --muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --surface: #f8fafc;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f1f5f9;
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.75rem 1rem 3rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.62rem 1.15rem;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #1e40af;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .sheet {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2.75rem;
+      box-shadow: 0 20px 45px -20px rgba(15, 23, 42, 0.14);
+    }
+
+    .resume-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 1.4rem;
+      flex-wrap: wrap;
+    }
+
+    .header-left h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .header-left .role {
+      margin-top: 0.35rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .header-right {
+      text-align: right;
+      font-size: 0.82rem;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .header-right a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .header-right a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 1.35rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding-bottom: 0.32rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0.72rem;
+    }
+
+    p {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .edu-item, .exp-item, .proj-item {
+      margin-bottom: 0.75rem;
+    }
+
+    .edu-item:last-child, .exp-item:last-child, .proj-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .row-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .item-meta {
+      font-size: 0.81rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .item-sub {
+      font-size: 0.83rem;
+      color: var(--text);
+      margin-top: 0.12rem;
+    }
+
+    .skills-table {
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 0.38rem 1rem;
+      font-size: 0.84rem;
+    }
+
+    .skills-table strong {
+      color: var(--ink);
+    }
+
+    .proj-item a {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      margin-left: 0.5rem;
+    }
+
+    .proj-item a:hover {
+      text-decoration: underline;
+    }
+
+    .proj-tech-inline {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    ul.clean-list {
+      padding-left: 1.1rem;
+      font-size: 0.84rem;
+      margin-top: 0.25rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 0.2rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .resume-footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 1.5rem 1.25rem; }
+      .header-right { text-align: left; }
+      .skills-table { grid-template-columns: 1fr; gap: 0.2rem; }
+      .skills-table strong { margin-top: 0.35rem; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0.45in 0.5in;
+        max-width: 100%;
+      }
+      a {
+        color: var(--ink) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn btn-outline">
+      &larr; Back to Portfolio
+    </a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <div class="header-left">
+        <h1>THALLAM SIDDHU</h1>
+        <p class="role">Software Developer | Full-Stack Developer | Technology Enthusiast</p>
+      </div>
+      <div class="header-right">
+        <div>India · Thallam Siddhu Official</div>
+        <div>Portfolio: <a href="https://thallam-siddhu.github.io/thallam-siddhu/" target="_blank" rel="noopener noreferrer">thallam-siddhu.github.io/thallam-siddhu/</a></div>
+        <div>GitHub: <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer">github.com/thallam-siddhu</a></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary &amp; Professional Goal</h2>
+      <p>
+        Computer Science and Engineering student at Dhaanish Ahmed College of Engineering (Autonomous) with hands-on
+        experience developing web applications, backend systems, database-driven platforms, and software tools.
+        Dedicated to becoming a skilled Software Developer by continuously improving programming knowledge,
+        developing innovative applications, and working on real-world technical challenges.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="row-between">
+          <span class="item-title">Bachelor of Engineering – Computer Science and Engineering</span>
+          <span class="item-meta">2024–2028</span>
+        </div>
+        <div class="item-sub">Dhaanish Ahmed College of Engineering (Autonomous) · <strong>Current CGPA: 8.45</strong></div>
+        <div class="item-sub">Semester-wise CGPA: Sem 1: 8.40 &nbsp;|&nbsp; Sem 2: 8.27 &nbsp;|&nbsp; Sem 3: 8.47 &nbsp;|&nbsp; Sem 4: 8.34</div>
+      </div>
+      <div class="edu-item">
+        <div class="row-between">
+          <span class="item-title">Higher Secondary Education (11th &amp; 12th)</span>
+          <span class="item-meta">2023–2024</span>
+        </div>
+        <div class="item-sub">Rayalaseema Junior College, Srikalahasti · <strong>Marks: 642/1000</strong></div>
+      </div>
+      <div class="edu-item">
+        <div class="row-between">
+          <span class="item-title">Secondary School Education (10th)</span>
+          <span class="item-meta">2022</span>
+        </div>
+        <div class="item-sub">ZPHS Ragigunta · <strong>Marks: 414/600</strong></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-table">
+        <strong>Programming Languages</strong>
+        <span>Python, JavaScript</span>
+
+        <strong>Frontend Development</strong>
+        <span>HTML5, CSS3, JavaScript</span>
+
+        <strong>Backend Development</strong>
+        <span>Python, Flask, FastAPI, REST API Development</span>
+
+        <strong>Database Technologies</strong>
+        <span>SQLite, MySQL, Database Design</span>
+
+        <strong>Frameworks &amp; Libraries</strong>
+        <span>Flask, FastAPI, Flutter</span>
+
+        <strong>Developer Tools</strong>
+        <span>Visual Studio Code, Git, GitHub, Render, Vercel</span>
+
+        <strong>Other Technical Skills</strong>
+        <span>API Integration, Authentication Systems, Database Management, Application Deployment, Debugging and Problem Solving, Full-Stack Web Development</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">Smart Weather</span>
+          <span>
+            <a href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="https://github.com/thallam-siddhu/smart-weather" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <p class="item-sub">Responsive weather forecasting application with real-time updates, hourly and weekly forecasts, location-based weather info, and interactive maps.</p>
+        <p class="proj-tech-inline">Technologies: HTML, CSS, JavaScript, Weather APIs, Leaflet.</p>
+      </div>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">Easy Compiler</span>
+          <span>
+            <a href="https://easy-compiler.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="https://github.com/thallam-siddhu/easy-compiler" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <p class="item-sub">Online multi-language code compiler with Monaco Editor, Run/Stop/Clear controls, interactive terminal input, and error handling across 11 languages.</p>
+        <p class="proj-tech-inline">Technologies: Python, Flask, HTML, CSS, JavaScript, Monaco Editor, JDoodle API.</p>
+      </div>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">PasswordVault</span>
+          <span>
+            <a href="https://github.com/thallam-siddhu/passwordvault" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <p class="item-sub">Password management application securely storing website login credentials with Fernet encryption, user authentication, and Gmail OTP verification.</p>
+        <p class="proj-tech-inline">Technologies: Python, Flask, SQLite, Cryptography, Fernet Encryption, Gmail OTP.</p>
+      </div>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">Hostel Management System</span>
+          <span>
+            <a href="https://hostel-management-system-n82f.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            <a href="https://github.com/thallam-siddhu/hostel-management-system" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <p class="item-sub">Centralized hostel administration platform supporting multiple blocks, room/capacity management, student records, admin dashboard, and role-based security.</p>
+        <p class="proj-tech-inline">Technologies: Python, Flask, SQLite, HTML, CSS, JavaScript.</p>
+      </div>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">Calculator Pro</span>
+          <span>
+            <a href="https://calculator-two-sandy-72.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </span>
+        </div>
+        <p class="item-sub">Modern responsive calculator web application designed for convenient mathematical calculations through a clean interface.</p>
+        <p class="proj-tech-inline">Technologies: HTML, CSS, JavaScript.</p>
+      </div>
+
+      <div class="proj-item">
+        <div class="row-between">
+          <span class="item-title">Student Hub</span>
+          <span>
+            <a href="https://student-hub-psi-self.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </span>
+        </div>
+        <p class="item-sub">Student-focused digital platform combining educational resources, student services, and academic tools inside a centralized dashboard.</p>
+        <p class="proj-tech-inline">Technologies: Python, FastAPI, SQLite, HTML, CSS, JavaScript.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="exp-item">
+        <div class="row-between">
+          <span class="item-title">C Programming Intern — CODTECH IT Solutions</span>
+          <span class="item-meta">01 Dec 2025 – 29 Dec 2025 (4 Weeks)</span>
+        </div>
+        <p class="item-sub">Completed a four-week internship in the C Programming domain, gaining practical exposure to programming concepts and software development.</p>
+      </div>
+      <div class="exp-item">
+        <span class="item-title">Additional Experience</span>
+        <ul class="clean-list">
+          <li>Independent software project development, web application deployment, and database/backend work.</li>
+          <li>Approximately six months of tractor operation experience after completing higher secondary education.</li>
+          <li>Agricultural work experience from school years.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul class="clean-list">
+        <li>
+          <strong>Joy of Computing using Python</strong> — NPTEL (Score: 54%, PDF: NPTEL25CS69S74320144404463129.pdf)
+          · <a href="https://share.google/HttZq4JKUDaWQZiWu" target="_blank" rel="noopener noreferrer" style="color: #1d4ed8;">View Certificate</a>
+        </li>
+        <li>
+          <strong>C Programming Internship</strong> — CODTECH IT Solutions (01 Dec 2025 – 29 Dec 2025, 4 Weeks; historical internship certificate)
+          · <a href="https://codtechlearning.com/api/certificates/verify-standalone/5B4886E7C7575A34" target="_blank" rel="noopener noreferrer" style="color: #1d4ed8;">Verify</a>
+        </li>
+        <li>
+          <strong>AI Tools Workshop</strong> — AI productivity, workplace automation, AI business applications, and AI workflow optimization
+          · <a href="https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971252434" target="_blank" rel="noopener noreferrer" style="color: #1d4ed8;">View Certificate</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Soft Skills</h2>
+        <p>Problem Solving, Self Learning, Logical Thinking, Time Management, Adaptability, Team Collaboration, Creativity, Continuous Learning.</p>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <p>Telugu, English, Hindi (Reading &amp; Writing), Tamil.</p>
+      </div>
+    </section>
+
+    <footer class="resume-footer">
+      Developed by Thallam Siddhu | Thallam Siddhu Official
+    </footer>
+  </main>
+</body>
+</html>
