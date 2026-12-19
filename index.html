@@ -3,615 +3,1187 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Thallam Siddhu — Software Developer & Computer Science and Engineering Student. Official personal portfolio showcasing web applications, full-stack systems, and software projects." />
-  <meta name="keywords" content="Thallam Siddhu, Software Developer, TS Official Portfolio, Python, JavaScript, FastAPI, Flask, Full-Stack Developer" />
+  <title>Thallam Siddhu – Official Portfolio | Software Developer</title>
+  <meta
+    name="description"
+    content="Official portfolio of Thallam Siddhu, a Software Developer and Computer Science and Engineering student building full-stack web applications, backend systems, and database-driven platforms."
+  />
+  <meta
+    name="keywords"
+    content="Thallam Siddhu, Thallam Siddhu Official, Software Developer, Full-Stack Developer, Python, Flask, FastAPI, JavaScript, Portfolio, Dhaanish Ahmed College of Engineering"
+  />
   <meta name="author" content="Thallam Siddhu" />
-  <meta name="theme-color" content="#05070c" />
-  <title>Thallam Siddhu | Software Developer — TS Official Portfolio</title>
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="canonical" href="https://thallam-siddhu.github.io/thallam-siddhu/" />
+
+  <!-- Open Graph / Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Thallam Siddhu – Official Portfolio | Software Developer" />
+  <meta
+    property="og:description"
+    content="Software Developer | Full-Stack Developer | Technology Enthusiast. Explore projects, technical skills, education, and verified certifications."
+  />
+  <meta property="og:url" content="https://thallam-siddhu.github.io/thallam-siddhu/" />
+  <meta property="og:site_name" content="Thallam Siddhu Official" />
+
+  <!-- TS Lettermark SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M13 21h22v6h-8v20h-6V27h-8v-6z' fill='%23ffffff'/%3E%3Cpath d='M36 27c0-3.5 3-6 8.5-6 3.2 0 5.9 1.1 7.5 2.7l-3.2 4.1c-1.1-1-2.5-1.6-4.1-1.6-2 0-3 .7-3 1.7 0 1 .9 1.5 3.6 2.1l1.7.4c5 1.1 7.3 3.2 7.3 7.3 0 4.6-3.7 7.6-9.6 7.6-3.9 0-7.2-1.3-9.2-3.3l3.3-4.3c1.5 1.4 3.6 2.2 5.9 2.2 2.2 0 3.5-.8 3.5-2 0-1.1-.8-1.6-3.7-2.3l-1.7-.4c-4.7-1.1-6.8-3.3-6.8-7.2z' fill='%2393c5fd'/%3E%3C/svg%3E"
+  />
+
+  <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Thallam Siddhu",
+      "alternateName": "Thallam Siddhu Official",
+      "jobTitle": "Software Developer",
+      "url": "https://thallam-siddhu.github.io/thallam-siddhu/",
+      "sameAs": [
+        "https://github.com/thallam-siddhu"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Dhaanish Ahmed College of Engineering (Autonomous)"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      },
+      "knowsLanguage": ["Telugu", "English", "Hindi", "Tamil"],
+      "knowsAbout": [
+        "Python",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Flask",
+        "FastAPI",
+        "SQLite",
+        "MySQL",
+        "REST API Development",
+        "Full-Stack Web Development"
+      ]
+    }
+  </script>
 </head>
 <body>
-  <!-- Scroll Progress Bar -->
-  <div class="scroll-progress" id="scroll-progress"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Ambient Background Layers -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-noise" aria-hidden="true"></div>
-  <div class="bg-glow glow-1" aria-hidden="true"></div>
-  <div class="bg-glow glow-2" aria-hidden="true"></div>
-  <div class="bg-glow glow-3" aria-hidden="true"></div>
-
-  <!-- Mobile Drawer Backdrop -->
-  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
-
-  <!-- Navigation Header -->
-  <header class="site-header" id="header">
+  <!-- ======================================================================
+       Navigation Bar
+       ====================================================================== -->
+  <header class="navbar" id="navbar">
     <div class="container nav-container">
-      <a href="#home" class="brand-logo" aria-label="Thallam Siddhu Home">
-        <svg class="ts-lettermark" width="40" height="40" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TS Logo">
-          <rect x="1.5" y="1.5" width="41" height="41" rx="11" fill="url(#ts_bg)" stroke="url(#ts_border)" stroke-width="1.5"/>
-          <path d="M10 15H22V18.2H17.7V30H14.3V18.2H10V15Z" fill="#F8FAFC"/>
-          <path d="M24.2 25.4H27.4C27.6 26.8 28.8 27.5 30.6 27.5C32.3 27.5 33.4 26.8 33.4 25.7C33.4 24.7 32.6 24.2 30.6 23.8L28.7 23.4C25.9 22.8 24.5 21.4 24.5 19.1C24.5 16.4 26.9 14.7 30.4 14.7C33.9 14.7 36.2 16.4 36.4 19.2H33.2C33 18 32 17.3 30.4 17.3C28.8 17.3 27.8 18 27.8 19C27.8 19.9 28.6 20.4 30.5 20.8L32.4 21.2C35.4 21.8 36.8 23.1 36.8 25.5C36.8 28.4 34.3 30.2 30.5 30.2C26.7 30.2 24.4 28.3 24.2 25.4Z" fill="url(#ts_accent)"/>
+      <a href="#home" class="brand" aria-label="Thallam Siddhu Official Portfolio Home">
+        <svg class="ts-logo" width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
-            <linearGradient id="ts_bg" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#0F172A"/>
-              <stop offset="1" stop-color="#05070C"/>
-            </linearGradient>
-            <linearGradient id="ts_border" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#22D3EE"/>
-              <stop offset="1" stop-color="#6366F1"/>
-            </linearGradient>
-            <linearGradient id="ts_accent" x1="24" y1="14" x2="37" y2="30" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#38BDF8"/>
-              <stop offset="1" stop-color="#22D3EE"/>
+            <linearGradient id="tsBrandGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0f172a" />
+              <stop offset="100%" stop-color="#1d4ed8" />
             </linearGradient>
           </defs>
+          <rect width="48" height="48" rx="12" fill="url(#tsBrandGrad)" />
+          <rect x="1" y="1" width="46" height="46" rx="11" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
+          <path d="M9.5 15.5H26.5V20H20.3V34H15.7V20H9.5V15.5Z" fill="#FFFFFF" />
+          <path d="M27.2 20.6C27.2 17.5 29.8 15.4 33.7 15.4C36.3 15.4 38.4 16.3 39.8 17.7L37.2 20.9C36.2 20 35 19.4 33.6 19.4C32.2 19.4 31.5 20 31.5 20.8C31.5 21.6 32.1 22 34.3 22.5L35.4 22.8C38.9 23.6 40.5 25.3 40.5 28.4C40.5 32 37.7 34.3 33.2 34.3C30.2 34.3 27.6 33.2 26 31.5L28.6 28.1C29.8 29.3 31.5 30.1 33.3 30.1C35 30.1 36 29.4 36 28.5C36 27.6 35.3 27.2 33.1 26.6L32 26.3C28.7 25.5 27.2 23.8 27.2 20.6Z" fill="#93C5FD" />
         </svg>
         <div class="brand-text">
-          <span class="brand-name">THALLAM SIDDHU</span>
-          <span class="brand-sub">TS Official</span>
+          <span class="brand-name">Thallam Siddhu</span>
+          <span class="brand-tag">Official Portfolio</span>
         </div>
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
-      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#certifications" class="nav-link">Certifications</a></li>
-          <li><a href="#contact" class="nav-link nav-cta">Connect</a></li>
-        </ul>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <a href="resume.html" class="btn btn-primary btn-sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Resume
+          </a>
+        </div>
       </nav>
     </div>
   </header>
 
-  <main id="home">
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container hero-grid">
+  <main id="main-content">
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="container hero-container">
         <div class="hero-content">
-          <div class="status-badge animate-fade-up" style="--delay: 0.05s">
-            <span class="status-dot"></span>
-            <span>B.E. Computer Science &amp; Engineering • 2024–2028</span>
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.E. CSE (2024–2028) · India</span>
           </div>
 
-          <h1 class="hero-title animate-fade-up" style="--delay: 0.12s">THALLAM SIDDHU</h1>
-          <p class="hero-subtitle animate-fade-up" style="--delay: 0.2s">
-            Software Developer <span class="divider">/</span> <span id="typed-role" class="typed-highlight">Technology Enthusiast</span><span class="cursor-blink">_</span>
-          </p>
-          <p class="hero-tagline animate-fade-up" style="--delay: 0.28s">
-            "Turning ideas into practical digital solutions."
-          </p>
-          <p class="hero-description animate-fade-up" style="--delay: 0.35s">
-            I am Thallam Siddhu, a passionate Computer Science and Engineering student interested in software development, web technologies, and practical problem-solving. I enjoy transforming ideas into useful digital products and building applications that solve real-world problems.
+          <h1 class="hero-title">
+            Thallam <span class="accent-word">Siddhu</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span>Software Developer · Full-Stack Web Applications</span>
           </p>
 
-          <div class="hero-actions animate-fade-up" style="--delay: 0.42s">
+          <p class="hero-description">
+            I build practical web applications and backend tools using Python, JavaScript, and modern web technologies.
+            Currently studying Computer Science and Engineering at Dhaanish Ahmed College of Engineering.
+          </p>
+
+          <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">
-              <span>Explore Projects</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              View projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
             </a>
-            <a href="#contact" class="btn btn-secondary">Contact</a>
-            <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span>GitHub</span>
+            <a href="resume.html" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              View resume
             </a>
+            <a
+              href="https://github.com/thallam-siddhu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              GitHub profile
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Portfolio highlights">
+            <div class="metric-item">
+              <span class="metric-value">8.45</span>
+              <span class="metric-label">Current CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">6</span>
+              <span class="metric-label">Featured Projects</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">5</span>
+              <span class="metric-label">Live Deployments</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">2</span>
+              <span class="metric-label">Certifications</span>
+            </div>
           </div>
         </div>
 
-        <!-- Interactive Developer Workspace Visual -->
-        <div class="hero-visual animate-fade-up" style="--delay: 0.25s">
-          <div class="dev-workspace spotlight-card tilt-card">
-            <div class="workspace-header">
-              <div class="window-controls">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
+        <!-- Engineering Profile Card -->
+        <aside class="hero-panel reveal visible" aria-label="Developer Profile Summary">
+          <div class="profile-card">
+            <div class="profile-card-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
               </div>
-              <span class="window-title">siddhu_profile.py</span>
-              <span class="window-badge">TS Official</span>
+              <div class="view-tabs" role="tablist" aria-label="Profile display format">
+                <button
+                  type="button"
+                  class="view-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="profileSummaryPane"
+                  id="tabSummary"
+                >
+                  Profile
+                </button>
+                <button
+                  type="button"
+                  class="view-tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="profileJsonPane"
+                  id="tabJson"
+                >
+                  JSON
+                </button>
+              </div>
             </div>
-            <div class="workspace-body">
-              <pre class="code-block"><code><span class="ln">1</span>  <span class="kw">class</span> <span class="cls">SoftwareDeveloper</span>:
-<span class="ln">2</span>      <span class="kw">def</span> <span class="fn">__init__</span>(<span class="param">self</span>):
-<span class="ln">3</span>          <span class="param">self</span>.name = <span class="str">"Thallam Siddhu"</span>
-<span class="ln">4</span>          <span class="param">self</span>.brand = <span class="str">"TS Digital Services"</span>
-<span class="ln">5</span>          <span class="param">self</span>.degree = <span class="str">"B.E. CSE (2024–2028)"</span>
-<span class="ln">6</span>          <span class="param">self</span>.cgpa = <span class="num">8.45</span>
-<span class="ln">7</span>          <span class="param">self</span>.location = <span class="str">"India"</span>
-<span class="ln">8</span>
-<span class="ln">9</span>      <span class="kw">def</span> <span class="fn">core_stack</span>(<span class="param">self</span>):
-<span class="ln">10</span>         <span class="kw">return</span> [
-<span class="ln">11</span>             <span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Java"</span>,
-<span class="ln">12</span>             <span class="str">"FastAPI"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>
-<span class="ln">13</span>         ]</code></pre>
+
+            <div class="profile-card-body">
+              <div id="profileSummaryPane" role="tabpanel" aria-labelledby="tabSummary">
+                <div class="profile-identity">
+                  <div class="profile-monogram" aria-hidden="true">
+                    <svg width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.5 15.5H26.5V20H20.3V34H15.7V20H9.5V15.5Z" fill="#FFFFFF" />
+                      <path d="M27.2 20.6C27.2 17.5 29.8 15.4 33.7 15.4C36.3 15.4 38.4 16.3 39.8 17.7L37.2 20.9C36.2 20 35 19.4 33.6 19.4C32.2 19.4 31.5 20 31.5 20.8C31.5 21.6 32.1 22 34.3 22.5L35.4 22.8C38.9 23.6 40.5 25.3 40.5 28.4C40.5 32 37.7 34.3 33.2 34.3C30.2 34.3 27.6 33.2 26 31.5L28.6 28.1C29.8 29.3 31.5 30.1 33.3 30.1C35 30.1 36 29.4 36 28.5C36 27.6 35.3 27.2 33.1 26.6L32 26.3C28.7 25.5 27.2 23.8 27.2 20.6Z" fill="#93C5FD" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h2>Thallam Siddhu</h2>
+                    <p>Software Developer</p>
+                  </div>
+                </div>
+
+                <ul class="snapshot-list">
+                  <li>
+                    <span class="snap-key">Degree</span>
+                    <span class="snap-val">B.E. – Computer Science &amp; Engg.</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">College</span>
+                    <span class="snap-val">Dhaanish Ahmed College of Engg.</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">Status</span>
+                    <span class="snap-val">Autonomous · 2024–2028</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">Current CGPA</span>
+                    <span class="snap-val accent mono">8.45 / 10</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">Core Stack</span>
+                    <span class="snap-val">Python, JS, Flask, FastAPI</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">Databases</span>
+                    <span class="snap-val">SQLite, MySQL</span>
+                  </li>
+                  <li>
+                    <span class="snap-key">Location</span>
+                    <span class="snap-val">India</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div id="profileJsonPane" role="tabpanel" aria-labelledby="tabJson" hidden>
+                <pre class="profile-json"><code><span class="json-punc">{</span>
+  <span class="json-key">"name"</span><span class="json-punc">:</span> <span class="json-str">"Thallam Siddhu"</span><span class="json-punc">,</span>
+  <span class="json-key">"title"</span><span class="json-punc">:</span> <span class="json-str">"Software Developer"</span><span class="json-punc">,</span>
+  <span class="json-key">"brand"</span><span class="json-punc">:</span> <span class="json-str">"Thallam Siddhu Official"</span><span class="json-punc">,</span>
+  <span class="json-key">"degree"</span><span class="json-punc">:</span> <span class="json-str">"B.E. Computer Science"</span><span class="json-punc">,</span>
+  <span class="json-key">"period"</span><span class="json-punc">:</span> <span class="json-str">"2024-2028"</span><span class="json-punc">,</span>
+  <span class="json-key">"cgpa"</span><span class="json-punc">:</span> <span class="json-num">8.45</span><span class="json-punc">,</span>
+  <span class="json-key">"languages"</span><span class="json-punc">:</span> <span class="json-punc">[</span><span class="json-str">"Python"</span><span class="json-punc">,</span> <span class="json-str">"JavaScript"</span><span class="json-punc">],</span>
+  <span class="json-key">"frameworks"</span><span class="json-punc">:</span> <span class="json-punc">[</span><span class="json-str">"Flask"</span><span class="json-punc">,</span> <span class="json-str">"FastAPI"</span><span class="json-punc">,</span> <span class="json-str">"Flutter"</span><span class="json-punc">],</span>
+  <span class="json-key">"databases"</span><span class="json-punc">:</span> <span class="json-punc">[</span><span class="json-str">"SQLite"</span><span class="json-punc">,</span> <span class="json-str">"MySQL"</span><span class="json-punc">],</span>
+  <span class="json-key">"location"</span><span class="json-punc">:</span> <span class="json-str">"India"</span>
+<span class="json-punc">}</span></code></pre>
+              </div>
             </div>
-            <div class="workspace-footer">
-              <div class="metric-chip">
-                <span class="metric-label">Current CGPA</span>
-                <span class="metric-val">8.45 / 10</span>
-              </div>
-              <div class="metric-chip">
-                <span class="metric-label">Live Applications</span>
-                <span class="metric-val">7 Built</span>
-              </div>
+
+            <div class="profile-card-footer">
+              <span class="profile-brand-chip">Thallam Siddhu Official</span>
+              <button
+                type="button"
+                class="copy-mini-btn"
+                data-copy="https://thallam-siddhu.github.io/thallam-siddhu/"
+                aria-label="Copy official portfolio URL"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                Copy URL
+              </button>
             </div>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <!-- About & Professional Interests Section -->
+    <!-- ====================================================================
+         About Section
+         ==================================================================== -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">01 / Overview</span>
-          <h2 class="section-title">About &amp; Career Focus</h2>
-          <p class="section-subtitle">Engineering practical software applications with clean architecture and continuous self-improvement.</p>
+          <div class="section-header-main">
+            <span class="section-eyebrow">Profile</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+              Passionate about software development, practical engineering, and turning ideas into dependable digital products.
+            </p>
+          </div>
         </div>
 
         <div class="about-grid">
-          <div class="glass-card spotlight-card about-narrative reveal">
-            <h3>Developer Background</h3>
-            <p>
-              I am currently pursuing my <strong>Bachelor of Engineering in Computer Science and Engineering</strong> at <strong>Dhaanish Ahmed College of Engineering (Autonomous)</strong> (2024–2028), maintaining a current CGPA of <strong>8.45</strong>.
-            </p>
-            <p>
-              I continuously improve my programming, development, and problem-solving skills through practical projects and independent learning. From browser-based multi-language code execution environments to encrypted credential vaults and unified web platforms, I focus on building software that people can rely on every day.
-            </p>
-
-            <div class="objective-box">
-              <h4>Career Objective</h4>
+          <div class="about-main">
+            <article class="card about-card reveal">
+              <h3>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+                Engineering Background
+              </h3>
               <p>
-                To grow as a professional software developer by building practical applications, improving technical expertise, solving real-world problems, and contributing to innovative software development projects.
+                I am <strong>Thallam Siddhu</strong>, a Computer Science and Engineering student at
+                <strong>Dhaanish Ahmed College of Engineering (Autonomous)</strong>, passionate about software development,
+                technology, and innovation.
               </p>
-            </div>
+              <p>
+                I am an aspiring Software Developer interested in building practical applications, developing user-friendly
+                interfaces, solving real-world problems, and learning emerging technologies.
+              </p>
+              <p>
+                I have hands-on experience developing web applications, backend systems, database-driven platforms, and
+                software tools. I enjoy transforming ideas into functional digital products and continuously improving my
+                technical knowledge through practical projects.
+              </p>
+
+              <div class="highlights-grid">
+                <div class="highlight-box">
+                  <span class="hb-label">Portfolio Brand</span>
+                  <span class="hb-val">Thallam Siddhu Official</span>
+                </div>
+                <div class="highlight-box">
+                  <span class="hb-label">Academic Period</span>
+                  <span class="hb-val">2024–2028 (B.E. CSE)</span>
+                </div>
+                <div class="highlight-box">
+                  <span class="hb-label">Primary Focus</span>
+                  <span class="hb-val">Full-Stack Web Development</span>
+                </div>
+                <div class="highlight-box">
+                  <span class="hb-label">Location</span>
+                  <span class="hb-val">India</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card goal-card reveal reveal-delay-1">
+              <h3>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="6" />
+                  <circle cx="12" cy="12" r="2" />
+                </svg>
+                Professional Goal
+              </h3>
+              <p>
+                To become a skilled Software Developer by continuously improving my programming knowledge, developing
+                innovative applications, and working on real-world technical challenges.
+              </p>
+              <p>
+                I aim to contribute to meaningful software projects, collaborate with talented developers, and build
+                technology solutions that make everyday tasks easier.
+              </p>
+            </article>
           </div>
 
-          <div class="glass-card spotlight-card interests-card reveal" style="--delay: 0.12s">
-            <h3>Professional Interests</h3>
-            <p class="interests-note">Core areas of continuous study and hands-on exploration:</p>
-            <ul class="interests-list">
-              <li><span class="interest-icon">◆</span><span>Software Development</span></li>
-              <li><span class="interest-icon">◆</span><span>Full-Stack Web Development</span></li>
-              <li><span class="interest-icon">◆</span><span>Python Development</span></li>
-              <li><span class="interest-icon">◆</span><span>Artificial Intelligence</span></li>
-              <li><span class="interest-icon">◆</span><span>Educational Technology</span></li>
-              <li><span class="interest-icon">◆</span><span>Real-World Problem Solving</span></li>
-              <li><span class="interest-icon">◆</span><span>Building Useful Digital Products</span></li>
-            </ul>
+          <div class="about-side">
+            <article class="card meta-card reveal reveal-delay-1">
+              <h3>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                Soft Skills
+              </h3>
+              <div class="pill-group">
+                <span class="pill">Problem Solving</span>
+                <span class="pill">Self Learning</span>
+                <span class="pill">Logical Thinking</span>
+                <span class="pill">Time Management</span>
+                <span class="pill">Adaptability</span>
+                <span class="pill">Team Collaboration</span>
+                <span class="pill">Creativity</span>
+                <span class="pill">Continuous Learning</span>
+              </div>
+            </article>
+
+            <article class="card meta-card reveal reveal-delay-2">
+              <h3>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+                Languages
+              </h3>
+              <div class="lang-list">
+                <div class="lang-item">
+                  <span class="lang-name">Telugu</span>
+                  <span class="lang-level">Proficient</span>
+                </div>
+                <div class="lang-item">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Proficient</span>
+                </div>
+                <div class="lang-item">
+                  <span class="lang-name">Hindi</span>
+                  <span class="lang-level muted">Reading &amp; Writing</span>
+                </div>
+                <div class="lang-item">
+                  <span class="lang-name">Tamil</span>
+                  <span class="lang-level muted">Known</span>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills Section -->
-    <section class="section" id="skills">
+    <!-- ====================================================================
+         Technical Skills Section
+         ==================================================================== -->
+    <section class="section section-alt" id="skills">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">02 / Capabilities</span>
-          <h2 class="section-title">Technical Skills</h2>
-          <p class="section-subtitle">Languages, frameworks, databases, and engineering tools used across my software projects.</p>
+          <div class="section-header-main">
+            <span class="section-eyebrow">Skills</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core languages, web frameworks, databases, and engineering tools used to build and deploy full-stack applications.
+            </p>
+          </div>
         </div>
 
         <div class="skills-grid">
-          <div class="glass-card spotlight-card skill-card reveal">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
               </div>
-              <h3>Programming Languages</h3>
+              <div>
+                <h3>Programming Languages</h3>
+                <span>Core development languages</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">JavaScript</span>
-              <span class="skill-pill">Java</span>
+              <span>Python</span>
+              <span>JavaScript</span>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.08s">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+          <article class="card skill-card reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                  <line x1="3" y1="9" x2="21" y2="9" />
+                  <line x1="9" y1="21" x2="9" y2="9" />
+                </svg>
               </div>
-              <h3>Frontend Development</h3>
+              <div>
+                <h3>Frontend Development</h3>
+                <span>Responsive interfaces &amp; UI</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">HTML5</span>
-              <span class="skill-pill">CSS3</span>
-              <span class="skill-pill">JavaScript</span>
-              <span class="skill-pill">Responsive Web Design</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.16s">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+          <article class="card skill-card reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                  <line x1="6" y1="6" x2="6.01" y2="6" />
+                  <line x1="6" y1="18" x2="6.01" y2="18" />
+                </svg>
               </div>
-              <h3>Backend Development</h3>
+              <div>
+                <h3>Backend Development</h3>
+                <span>APIs &amp; server architecture</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">Flask</span>
-              <span class="skill-pill">FastAPI</span>
+              <span>Python</span>
+              <span>Flask</span>
+              <span>FastAPI</span>
+              <span>REST API Development</span>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card skill-card reveal">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
               </div>
-              <h3>Database</h3>
+              <div>
+                <h3>Database Technologies</h3>
+                <span>Storage &amp; schema design</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">SQLite</span>
+              <span>SQLite</span>
+              <span>MySQL</span>
+              <span>Database Design</span>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.08s">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          <article class="card skill-card reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
               </div>
-              <h3>Development Tools</h3>
+              <div>
+                <h3>Frameworks &amp; Libraries</h3>
+                <span>App &amp; interactive tooling</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">Git</span>
-              <span class="skill-pill">GitHub</span>
-              <span class="skill-pill">Visual Studio Code</span>
+              <span>Flask</span>
+              <span>FastAPI</span>
+              <span>Flutter</span>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card skill-card reveal" style="--delay: 0.16s">
-            <div class="skill-card-header">
-              <div class="skill-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          <article class="card skill-card reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
               </div>
-              <h3>Engineering Focus</h3>
+              <div>
+                <h3>Developer Tools</h3>
+                <span>Editors, VCS &amp; hosting</span>
+              </div>
             </div>
             <div class="skill-tags">
-              <span class="skill-pill">API Integration</span>
-              <span class="skill-pill">Full-Stack Development</span>
-              <span class="skill-pill">Software Development</span>
-              <span class="skill-pill">Problem Solving</span>
-              <span class="skill-pill">Application Development</span>
+              <span>Visual Studio Code</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Render</span>
+              <span>Vercel</span>
             </div>
-          </div>
+          </article>
+
+          <article class="card skill-card wide reveal">
+            <div class="skill-card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Other Technical Skills</h3>
+                <span>End-to-end engineering capabilities</span>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span>API Integration</span>
+              <span>Authentication Systems</span>
+              <span>Database Management</span>
+              <span>Application Deployment</span>
+              <span>Debugging and Problem Solving</span>
+              <span>Full-Stack Web Development</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- ====================================================================
+         Projects Showcase Section
+         ==================================================================== -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">03 / Portfolio</span>
-          <h2 class="section-title">Featured Software Projects</h2>
-          <p class="section-subtitle">Real-world web applications, developer tools, and full-stack platforms built and deployed.</p>
+          <div class="section-header-main">
+            <span class="section-eyebrow">Selected work</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Practical full-stack web applications, backend systems, developer tools, and security-focused platforms built and deployed from scratch.
+            </p>
+          </div>
         </div>
 
-        <!-- Interactive Category Filter -->
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (7)</button>
-          <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack &amp; Backend</button>
-          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Frontend</button>
-          <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security &amp; Management</button>
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">
+            All Projects <span class="count">6</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="fullstack">
+            Full-Stack <span class="count">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="security">
+            Backend &amp; Security <span class="count">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="frontend">
+            Frontend &amp; Web <span class="count">2</span>
+          </button>
         </div>
 
-        <div class="projects-grid" id="projects-grid">
-          <!-- Project 1: Easy Compiler -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack web">
-            <div class="project-preview preview-compiler" aria-hidden="true">
-              <div class="preview-topbar">
-                <span>main.py — Monaco Editor</span>
-                <div class="preview-controls">
-                  <span class="ctrl run">Run</span>
-                  <span class="ctrl stop">Stop</span>
-                  <span class="ctrl clear">Clear</span>
-                </div>
-              </div>
-              <div class="preview-split">
-                <div class="preview-pane">
-                  <code>def solve(n):</code>
-                  <code>&nbsp;&nbsp;return n * n</code>
-                  <code>print(solve(8))</code>
-                </div>
-                <div class="preview-output">
-                  <span class="out-label">OUTPUT</span>
-                  <code>&gt; 64</code>
-                </div>
-              </div>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- PROJECT 1: SMART WEATHER -->
+          <article class="card project-card reveal" data-category="frontend" data-project-id="smart-weather">
+            <div class="project-preview">
+              <span class="project-index-badge">01</span>
+              <span class="project-cat-badge">Frontend &amp; API</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+                <rect width="380" height="24" rx="10" fill="#F8FAFC" />
+                <rect y="14" width="380" height="10" fill="#F8FAFC" />
+                <line x1="0" y1="24" x2="380" y2="24" stroke="#E2E8F0" />
+                <circle cx="14" cy="12" r="3" fill="#CBD5E1" />
+                <circle cx="24" cy="12" r="3" fill="#93C5FD" />
+                <circle cx="34" cy="12" r="3" fill="#1D4ED8" />
+                <rect x="130" y="7" width="120" height="10" rx="5" fill="#E2E8F0" />
+                <!-- Main Weather Card -->
+                <rect x="16" y="38" width="184" height="104" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
+                <circle cx="52" cy="70" r="14" fill="#2563EB" opacity="0.2" />
+                <circle cx="52" cy="70" r="9" fill="#1D4ED8" />
+                <path d="M58 76H76C80.4 76 84 72.4 84 68C84 63.8 80.7 60.4 76.6 60.1C75.1 55.9 71.1 53 66.5 53C60.7 53 56 57.7 56 63.5C56 64 56 64.5 56.1 65C53.2 65.8 51 68.4 51 71.6C51 74 54 76 58 76Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5" />
+                <rect x="98" y="54" width="76" height="12" rx="4" fill="#0F172A" />
+                <rect x="98" y="72" width="54" height="7" rx="3.5" fill="#64748B" opacity="0.5" />
+                <!-- Forecast Bars -->
+                <rect x="28" y="102" width="24" height="28" rx="4" fill="#FFFFFF" stroke="#BFDBFE" />
+                <rect x="34" y="114" width="12" height="10" rx="2" fill="#93C5FD" />
+                <rect x="58" y="102" width="24" height="28" rx="4" fill="#FFFFFF" stroke="#BFDBFE" />
+                <rect x="64" y="108" width="12" height="16" rx="2" fill="#2563EB" />
+                <rect x="88" y="102" width="24" height="28" rx="4" fill="#FFFFFF" stroke="#BFDBFE" />
+                <rect x="94" y="111" width="12" height="13" rx="2" fill="#60A5FA" />
+                <rect x="118" y="102" width="24" height="28" rx="4" fill="#FFFFFF" stroke="#BFDBFE" />
+                <rect x="124" y="116" width="12" height="8" rx="2" fill="#93C5FD" />
+                <rect x="148" y="102" width="40" height="28" rx="4" fill="#1D4ED8" />
+                <rect x="156" y="113" width="24" height="6" rx="3" fill="#FFFFFF" />
+                <!-- Leaflet Map Wireframe -->
+                <rect x="212" y="38" width="152" height="104" rx="8" fill="#F1F5F9" stroke="#CBD5E1" />
+                <path d="M212 72H364M212 108H364M256 38V142M316 38V142" stroke="#CBD5E1" stroke-dasharray="3 3" />
+                <path d="M225 124C255 104 275 112 296 86C312 66 334 70 352 54" stroke="#0284C7" stroke-width="2" fill="none" />
+                <circle cx="296" cy="86" r="14" fill="#2563EB" opacity="0.16" />
+                <circle cx="296" cy="86" r="5" fill="#1D4ED8" />
+                <rect x="222" y="48" width="52" height="16" rx="4" fill="#FFFFFF" stroke="#CBD5E1" />
+                <rect x="229" y="54" width="38" height="4" rx="2" fill="#1D4ED8" />
+              </svg>
             </div>
             <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Software Development / Online Compiler</div>
-                <div class="project-links">
-                  <a href="https://easy-compiler.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu/easy-compiler" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Easy Compiler</h3>
+              <h3>Smart Weather</h3>
               <p class="project-desc">
-                Easy Compiler is a browser-based coding platform that allows users to write and execute programs using multiple programming languages.
+                A responsive weather forecasting application that provides real-time weather information, hourly forecasts,
+                weekly forecasts, location-based weather updates, and interactive maps.
               </p>
               <ul class="project-features">
-                <li>Online code editor with Monaco Editor integration</li>
-                <li>Multiple programming language support &amp; execution output</li>
-                <li>Run, Stop, and Clear controls with structured error handling</li>
-              </ul>
-              <div class="project-tech">
-                <span>Python</span>
-                <span>Flask</span>
-                <span>JavaScript</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Monaco Editor</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: Smart Weather -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
-            <div class="project-preview preview-weather" aria-hidden="true">
-              <div class="weather-widget">
-                <div class="weather-main">
-                  <span class="weather-temp">28°C</span>
-                  <span class="weather-cond">Partly Cloudy • Live Forecast</span>
-                </div>
-                <div class="weather-bars">
-                  <div class="w-pill"><span>12:00</span><strong>29°</strong></div>
-                  <div class="w-pill"><span>15:00</span><strong>30°</strong></div>
-                  <div class="w-pill"><span>18:00</span><strong>26°</strong></div>
-                  <div class="w-pill"><span>21:00</span><strong>24°</strong></div>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Weather Application</div>
-                <div class="project-links">
-                  <a href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu/smart-weather" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Smart Weather</h3>
-              <p class="project-desc">
-                A modern weather application providing weather information and forecasts through a responsive interface.
-              </p>
-              <ul class="project-features">
-                <li>Current &amp; location-based weather details</li>
-                <li>Hourly and weekly forecast views</li>
-                <li>Interactive map integration across responsive viewports</li>
+                <li>Current weather information</li>
+                <li>Real-time weather updates</li>
+                <li>Hourly weather forecasts</li>
+                <li>Weekly weather forecasts</li>
+                <li>Location-based weather info</li>
+                <li>Interactive weather map</li>
+                <li>Responsive user interface</li>
               </ul>
               <div class="project-tech">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
                 <span>Weather APIs</span>
+                <span>Leaflet</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://smart-weather-tau.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/thallam-siddhu/smart-weather"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="smart-weather" aria-label="View Smart Weather details">
+                  Details
+                </button>
               </div>
             </div>
           </article>
 
-          <!-- Project 3: Calculator Pro -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
-            <div class="project-preview preview-calc" aria-hidden="true">
-              <div class="calc-mockup">
-                <div class="calc-screen">
-                  <span class="calc-expr">128 × 16</span>
-                  <span class="calc-res">2,048</span>
-                </div>
-                <div class="calc-keys">
-                  <span>7</span><span>8</span><span>9</span><span class="op">÷</span>
-                  <span>4</span><span>5</span><span>6</span><span class="op">×</span>
-                  <span>1</span><span>2</span><span>3</span><span class="op">−</span>
-                </div>
-              </div>
+          <!-- PROJECT 2: EASY COMPILER -->
+          <article class="card project-card reveal reveal-delay-1" data-category="fullstack" data-project-id="easy-compiler">
+            <div class="project-preview">
+              <span class="project-index-badge">02</span>
+              <span class="project-cat-badge">Full-Stack</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#0F172A" />
+                <rect width="380" height="28" rx="10" fill="#1E293B" />
+                <rect y="18" width="380" height="10" fill="#1E293B" />
+                <circle cx="14" cy="14" r="3" fill="#475569" />
+                <circle cx="24" cy="14" r="3" fill="#60A5FA" />
+                <circle cx="34" cy="14" r="3" fill="#2563EB" />
+                <rect x="54" y="8" width="68" height="12" rx="4" fill="#334155" />
+                <rect x="62" y="12" width="44" height="4" rx="2" fill="#93C5FD" />
+                <!-- Run / Stop / Clear buttons -->
+                <rect x="256" y="7" width="38" height="14" rx="4" fill="#1D4ED8" />
+                <rect x="266" y="12" width="18" height="4" rx="2" fill="#FFFFFF" />
+                <rect x="300" y="7" width="32" height="14" rx="4" fill="#334155" />
+                <rect x="338" y="7" width="30" height="14" rx="4" fill="#334155" />
+                <!-- Monaco Editor Split Pane -->
+                <rect x="14" y="40" width="212" height="102" rx="6" fill="#0B1120" stroke="#334155" />
+                <rect x="24" y="52" width="66" height="5" rx="2.5" fill="#60A5FA" />
+                <rect x="96" y="52" width="44" height="5" rx="2.5" fill="#BAE6FD" />
+                <rect x="36" y="66" width="84" height="5" rx="2.5" fill="#93C5FD" />
+                <rect x="36" y="80" width="118" height="5" rx="2.5" fill="#E2E8F0" opacity="0.7" />
+                <rect x="48" y="94" width="96" height="5" rx="2.5" fill="#38BDF8" />
+                <rect x="36" y="108" width="72" height="5" rx="2.5" fill="#94A3B8" />
+                <rect x="24" y="122" width="108" height="5" rx="2.5" fill="#60A5FA" />
+                <!-- Interactive Terminal Pane -->
+                <rect x="236" y="40" width="130" height="102" rx="6" fill="#1E293B" stroke="#334155" />
+                <rect x="246" y="50" width="52" height="5" rx="2.5" fill="#94A3B8" />
+                <line x1="236" y1="62" x2="366" y2="62" stroke="#334155" />
+                <rect x="246" y="72" width="74" height="5" rx="2.5" fill="#38BDF8" />
+                <rect x="246" y="85" width="98" height="5" rx="2.5" fill="#E2E8F0" opacity="0.65" />
+                <rect x="246" y="98" width="62" height="5" rx="2.5" fill="#93C5FD" />
+                <rect x="246" y="120" width="110" height="14" rx="4" fill="#0F172A" stroke="#334155" />
+                <rect x="254" y="125" width="32" height="4" rx="2" fill="#60A5FA" />
+              </svg>
             </div>
             <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Productivity Application</div>
-                <div class="project-links">
-                  <a href="https://calculatorproject-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Calculator Pro</h3>
+              <h3>Easy Compiler</h3>
               <p class="project-desc">
-                A modern calculator application designed to provide a clean and convenient calculation experience.
+                An online multi-language code compiler that allows users to write, execute, and test programs through a
+                browser-based coding environment.
               </p>
-              <div class="project-tech">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4: Student Hub -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack">
-            <div class="project-preview preview-hub" aria-hidden="true">
-              <div class="hub-mockup">
-                <div class="hub-header">Student Hub Portal</div>
-                <div class="hub-cards">
-                  <div class="hub-item">Academic Services</div>
-                  <div class="hub-item">Learning Resources</div>
-                  <div class="hub-item">Activity Tracker</div>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Educational Platform</div>
-                <div class="project-links">
-                  <a href="https://student-hub-psi-self.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Student Hub</h3>
-              <p class="project-desc">
-                Student Hub is an educational platform designed to bring useful student services, learning resources, and educational information together, helping students access services and organize academic activities.
+              <ul class="project-features">
+                <li>Online code editor</li>
+                <li>Multiple programming language support</li>
+                <li>Code execution via JDoodle API</li>
+                <li>Monaco Editor integration</li>
+                <li>Run, Stop, and Clear controls</li>
+                <li>Interactive terminal input</li>
+                <li>Error handling &amp; debugging</li>
+              </ul>
+              <p class="project-langs-note">
+                <strong>Supported Languages (11):</strong> Python, C, C++, Java, JavaScript, C#, Go, PHP, Ruby, Rust, and TypeScript.
               </p>
               <div class="project-tech">
                 <span>Python</span>
-                <span>FastAPI</span>
-                <span>JavaScript</span>
+                <span>Flask</span>
                 <span>HTML</span>
                 <span>CSS</span>
-                <span>SQLite</span>
+                <span>JavaScript</span>
+                <span>Monaco Editor</span>
+                <span>JDoodle API</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://easy-compiler.onrender.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/thallam-siddhu/easy-compiler"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="easy-compiler" aria-label="View Easy Compiler details">
+                  Details
+                </button>
               </div>
             </div>
           </article>
 
-          <!-- Project 5: PasswordVault -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack security">
-            <div class="project-preview preview-vault" aria-hidden="true">
-              <div class="vault-mockup">
-                <div class="vault-badge">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                  <span>Encrypted Credential Store</span>
-                </div>
-                <div class="vault-rows">
-                  <div class="v-row"><span>Auth</span><code>Email OTP Verified</code></div>
-                  <div class="v-row"><span>Cipher</span><code>••••••••••••</code></div>
-                </div>
-              </div>
+          <!-- PROJECT 3: PASSWORDVAULT -->
+          <article class="card project-card reveal" data-category="security" data-project-id="passwordvault">
+            <div class="project-preview">
+              <span class="project-index-badge">03</span>
+              <span class="project-cat-badge">Security &amp; Backend</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+                <rect width="120" height="156" rx="10" fill="#0F172A" />
+                <rect x="110" width="10" height="156" fill="#0F172A" />
+                <!-- Vault Shield -->
+                <path d="M60 40L88 50V74C88 92 75.5 106.5 60 112C44.5 106.5 32 92 32 74V50L60 40Z" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2" />
+                <rect x="51" y="72" width="18" height="15" rx="3" fill="#FFFFFF" />
+                <path d="M55 72V67C55 64.2 57.2 62 60 62C62.8 62 65 64.2 65 67V72" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+                <rect x="28" y="126" width="64" height="6" rx="3" fill="#93C5FD" opacity="0.7" />
+                <!-- Credential Rows -->
+                <rect x="138" y="20" width="110" height="8" rx="4" fill="#0F172A" />
+                <rect x="300" y="16" width="62" height="18" rx="5" fill="#1D4ED8" />
+                <rect x="312" y="23" width="38" height="4" rx="2" fill="#FFFFFF" />
+                <!-- Entry 1 -->
+                <rect x="138" y="46" width="224" height="26" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="148" y="54" width="10" height="10" rx="3" fill="#1D4ED8" />
+                <rect x="166" y="56" width="64" height="6" rx="3" fill="#334155" />
+                <circle cx="290" cy="59" r="2.5" fill="#64748B" />
+                <circle cx="298" cy="59" r="2.5" fill="#64748B" />
+                <circle cx="306" cy="59" r="2.5" fill="#64748B" />
+                <circle cx="314" cy="59" r="2.5" fill="#64748B" />
+                <rect x="328" y="53" width="24" height="12" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+                <!-- Entry 2 -->
+                <rect x="138" y="80" width="224" height="26" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="148" y="88" width="10" height="10" rx="3" fill="#0284C7" />
+                <rect x="166" y="90" width="80" height="6" rx="3" fill="#334155" />
+                <circle cx="290" cy="93" r="2.5" fill="#64748B" />
+                <circle cx="298" cy="93" r="2.5" fill="#64748B" />
+                <circle cx="306" cy="93" r="2.5" fill="#64748B" />
+                <circle cx="314" cy="93" r="2.5" fill="#64748B" />
+                <rect x="328" y="87" width="24" height="12" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+                <!-- OTP Bar -->
+                <rect x="138" y="116" width="224" height="24" rx="6" fill="#EFF6FF" stroke="#BFDBFE" />
+                <rect x="148" y="125" width="76" height="6" rx="3" fill="#1D4ED8" />
+                <rect x="278" y="122" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#93C5FD" />
+                <rect x="294" y="122" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#93C5FD" />
+                <rect x="310" y="122" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#93C5FD" />
+                <rect x="326" y="122" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#93C5FD" />
+                <rect x="342" y="122" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#93C5FD" />
+              </svg>
             </div>
             <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Password Management / Security Application</div>
-                <div class="project-links">
-                  <a href="https://github.com/thallam-siddhu/passwordvault" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">PasswordVault</h3>
+              <h3>PasswordVault</h3>
               <p class="project-desc">
-                PasswordVault is a password management application designed to securely store and manage user credentials.
+                A password management application designed to securely store and manage website login credentials using
+                encryption and authentication mechanisms.
               </p>
               <ul class="project-features">
-                <li>User registration, login authentication, and Email OTP verification</li>
-                <li>Encryption-focused password storage and credential management</li>
+                <li>User registration and login</li>
+                <li>Secure password storage</li>
+                <li>Fernet password encryption</li>
+                <li>Gmail OTP verification</li>
+                <li>Website credential management</li>
+                <li>Database-backed storage</li>
+                <li>User authentication</li>
               </ul>
               <div class="project-tech">
                 <span>Python</span>
                 <span>Flask</span>
+                <span>SQLite</span>
                 <span>Cryptography</span>
+                <span>Fernet Encryption</span>
+                <span>Gmail OTP</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/thallam-siddhu/passwordvault"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-dark btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub Repository
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="passwordvault" aria-label="View PasswordVault details">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: HOSTEL MANAGEMENT SYSTEM -->
+          <article class="card project-card reveal reveal-delay-1" data-category="fullstack" data-project-id="hostel-management-system">
+            <div class="project-preview">
+              <span class="project-index-badge">04</span>
+              <span class="project-cat-badge">Full-Stack</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+                <rect width="74" height="156" rx="10" fill="#F8FAFC" />
+                <rect x="64" width="10" height="156" fill="#F8FAFC" />
+                <line x1="74" y1="0" x2="74" y2="156" stroke="#E2E8F0" />
+                <rect x="14" y="16" width="46" height="10" rx="4" fill="#1D4ED8" />
+                <rect x="14" y="40" width="42" height="6" rx="3" fill="#CBD5E1" />
+                <rect x="14" y="56" width="38" height="6" rx="3" fill="#CBD5E1" />
+                <rect x="14" y="72" width="46" height="6" rx="3" fill="#93C5FD" />
+                <rect x="14" y="88" width="34" height="6" rx="3" fill="#CBD5E1" />
+                <!-- Admin KPIs -->
+                <rect x="90" y="16" width="84" height="38" rx="7" fill="#EFF6FF" stroke="#BFDBFE" />
+                <rect x="100" y="26" width="30" height="10" rx="3" fill="#1D4ED8" />
+                <rect x="100" y="40" width="52" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+                <rect x="184" y="16" width="84" height="38" rx="7" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="194" y="26" width="34" height="10" rx="3" fill="#0F172A" />
+                <rect x="194" y="40" width="54" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+                <rect x="278" y="16" width="86" height="38" rx="7" fill="#F0F9FF" stroke="#BAE6FD" />
+                <rect x="288" y="26" width="28" height="10" rx="3" fill="#0284C7" />
+                <rect x="288" y="40" width="54" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+                <!-- Hostel Blocks Grid -->
+                <rect x="90" y="68" width="274" height="74" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="102" y="78" width="58" height="22" rx="4" fill="#1D4ED8" />
+                <rect x="166" y="78" width="58" height="22" rx="4" fill="#2563EB" />
+                <rect x="230" y="78" width="58" height="22" rx="4" fill="#93C5FD" />
+                <rect x="294" y="78" width="58" height="22" rx="4" fill="#DBEAFE" stroke="#BFDBFE" />
+                <rect x="102" y="108" width="58" height="22" rx="4" fill="#60A5FA" />
+                <rect x="166" y="108" width="58" height="22" rx="4" fill="#DBEAFE" stroke="#BFDBFE" />
+                <rect x="230" y="108" width="58" height="22" rx="4" fill="#1D4ED8" />
+                <rect x="294" y="108" width="58" height="22" rx="4" fill="#2563EB" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Hostel Management System</h3>
+              <p class="project-desc">
+                A web-based hostel management platform designed to simplify hostel administration and student management
+                through a centralized system.
+              </p>
+              <ul class="project-features">
+                <li>Hostel management</li>
+                <li>Student management</li>
+                <li>Multiple hostel blocks</li>
+                <li>Room and capacity management</li>
+                <li>Administrative dashboard</li>
+                <li>Role-based security</li>
+                <li>Database management</li>
+              </ul>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Flask</span>
                 <span>SQLite</span>
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
               </div>
+              <div class="project-links">
+                <a
+                  href="https://hostel-management-system-n82f.onrender.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/thallam-siddhu/hostel-management-system"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="hostel-management-system" aria-label="View Hostel Management System details">
+                  Details
+                </button>
+              </div>
             </div>
           </article>
 
-          <!-- Project 6: Hostel Management System -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="fullstack security">
-            <div class="project-preview preview-hostel" aria-hidden="true">
-              <div class="hostel-mockup">
-                <div class="hostel-top">Hostel Operations Dashboard</div>
-                <div class="hostel-grid">
-                  <div class="h-box"><span>Room Allocation</span><strong>Active</strong></div>
-                  <div class="h-box"><span>Student Records</span><strong>Synced</strong></div>
-                </div>
-              </div>
+          <!-- PROJECT 5: CALCULATOR PRO -->
+          <article class="card project-card reveal" data-category="frontend" data-project-id="calculator-pro">
+            <div class="project-preview">
+              <span class="project-index-badge">05</span>
+              <span class="project-cat-badge">Frontend Web App</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="112" y="12" width="156" height="132" rx="14" fill="#FFFFFF" stroke="#CBD5E1" />
+                <!-- Display -->
+                <rect x="124" y="24" width="132" height="32" rx="8" fill="#0F172A" />
+                <rect x="180" y="34" width="64" height="10" rx="3" fill="#93C5FD" />
+                <!-- Keypad Grid -->
+                <rect x="124" y="64" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="158" y="64" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="192" y="64" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="226" y="64" width="30" height="15" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+                <rect x="124" y="84" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="158" y="84" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="192" y="84" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="226" y="84" width="30" height="15" rx="4" fill="#EFF6FF" stroke="#BFDBFE" />
+                <rect x="124" y="104" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="158" y="104" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="192" y="104" width="28" height="15" rx="4" fill="#F1F5F9" />
+                <rect x="226" y="104" width="30" height="32" rx="4" fill="#1D4ED8" />
+                <rect x="124" y="124" width="62" height="12" rx="4" fill="#F1F5F9" />
+                <rect x="192" y="124" width="28" height="12" rx="4" fill="#F1F5F9" />
+                <!-- Decorative side accents -->
+                <rect x="28" y="54" width="60" height="8" rx="4" fill="#DBEAFE" />
+                <rect x="28" y="70" width="44" height="6" rx="3" fill="#E2E8F0" />
+                <rect x="28" y="84" width="52" height="6" rx="3" fill="#E2E8F0" />
+                <rect x="292" y="54" width="60" height="8" rx="4" fill="#DBEAFE" />
+                <rect x="292" y="70" width="48" height="6" rx="3" fill="#E2E8F0" />
+                <rect x="292" y="84" width="38" height="6" rx="3" fill="#E2E8F0" />
+              </svg>
             </div>
             <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Management Application</div>
-                <div class="project-links">
-                  <a href="https://hostel-management-system-n82f.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu/hostel-management-system" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">Hostel Management System</h3>
+              <h3>Calculator Pro</h3>
               <p class="project-desc">
-                A web-based hostel management application designed to organize hostel information, room management, and student-related operations.
+                A modern calculator web application designed to provide convenient mathematical calculations through a
+                clean and responsive interface.
               </p>
+              <ul class="project-features">
+                <li>Interactive calculator interface</li>
+                <li>Mathematical calculations</li>
+                <li>Responsive design</li>
+                <li>User-friendly interface</li>
+              </ul>
+              <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://calculator-two-sandy-72.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="calculator-pro" aria-label="View Calculator Pro details">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 6: STUDENT HUB -->
+          <article class="card project-card reveal reveal-delay-1" data-category="fullstack" data-project-id="student-hub">
+            <div class="project-preview">
+              <span class="project-index-badge">06</span>
+              <span class="project-cat-badge">Full-Stack</span>
+              <svg viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="380" height="156" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+                <rect width="380" height="30" rx="10" fill="#0F172A" />
+                <rect y="20" width="380" height="10" fill="#0F172A" />
+                <rect x="16" y="10" width="66" height="10" rx="4" fill="#93C5FD" />
+                <rect x="256" y="11" width="34" height="8" rx="3" fill="#334155" />
+                <rect x="298" y="11" width="34" height="8" rx="3" fill="#334155" />
+                <rect x="340" y="9" width="24" height="12" rx="6" fill="#1D4ED8" />
+                <!-- Portal Cards -->
+                <rect x="16" y="44" width="110" height="46" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
+                <rect x="28" y="56" width="22" height="16" rx="4" fill="#1D4ED8" />
+                <rect x="58" y="57" width="54" height="6" rx="3" fill="#0F172A" />
+                <rect x="58" y="68" width="40" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+
+                <rect x="135" y="44" width="110" height="46" rx="8" fill="#F0F9FF" stroke="#BAE6FD" />
+                <rect x="147" y="56" width="22" height="16" rx="4" fill="#0284C7" />
+                <rect x="177" y="57" width="54" height="6" rx="3" fill="#0F172A" />
+                <rect x="177" y="68" width="44" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+
+                <rect x="254" y="44" width="110" height="46" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="266" y="56" width="22" height="16" rx="4" fill="#334155" />
+                <rect x="296" y="57" width="52" height="6" rx="3" fill="#0F172A" />
+                <rect x="296" y="68" width="38" height="5" rx="2.5" fill="#64748B" opacity="0.5" />
+                <!-- Academic Tools Row -->
+                <rect x="16" y="102" width="228" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
+                <rect x="28" y="114" width="120" height="6" rx="3" fill="#1D4ED8" />
+                <rect x="28" y="126" width="184" height="5" rx="2.5" fill="#CBD5E1" />
+                <rect x="254" y="102" width="110" height="40" rx="8" fill="#1D4ED8" />
+                <rect x="272" y="116" width="74" height="6" rx="3" fill="#FFFFFF" />
+                <rect x="284" y="126" width="50" height="5" rx="2.5" fill="#93C5FD" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Student Hub</h3>
+              <p class="project-desc">
+                A student-focused digital platform designed to bring educational resources, student services, and useful
+                academic tools together in one place.
+              </p>
+              <ul class="project-features">
+                <li>Student-focused dashboard</li>
+                <li>Educational resources</li>
+                <li>Student services</li>
+                <li>Academic tools</li>
+                <li>Centralized student platform</li>
+              </ul>
               <div class="project-tech">
                 <span>Python</span>
-                <span>Flask</span>
+                <span>FastAPI</span>
+                <span>SQLite</span>
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
-                <span>Database</span>
               </div>
-            </div>
-          </article>
-
-          <!-- Project 7: TS Digital Services -->
-          <article class="glass-card spotlight-card tilt-card project-card reveal" data-category="web">
-            <div class="project-preview preview-ts" aria-hidden="true">
-              <div class="ts-hub-mockup">
-                <div class="ts-hub-title">TS Digital Services Ecosystem</div>
-                <div class="ts-hub-pills">
-                  <span>Smart Weather</span>
-                  <span>Calculator Pro</span>
-                  <span>Easy Compiler</span>
-                  <span>Student Hub</span>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top-row">
-                <div class="project-category">Digital Services Platform</div>
-                <div class="project-links">
-                  <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
-                    <span>Live</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                  </a>
-                  <a href="https://github.com/thallam-siddhu/TS-Digital-Services" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
-                    <span>GitHub</span>
-                  </a>
-                </div>
-              </div>
-              <h3 class="project-title">TS Digital Services</h3>
-              <p class="project-desc">
-                TS Digital Services is a digital platform that brings multiple useful web applications and tools together under one brand, including Smart Weather, Calculator Pro, Easy Compiler, and Student Hub.
-              </p>
-              <div class="project-tech">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Web Development</span>
-                <span>Vercel</span>
+              <div class="project-links">
+                <a
+                  href="https://student-hub-psi-self.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal-open="student-hub" aria-label="View Student Hub details">
+                  Details
+                </button>
               </div>
             </div>
           </article>
@@ -619,147 +1191,618 @@
       </div>
     </section>
 
-    <!-- Education Timeline Section -->
+    <!-- ====================================================================
+         Experience Section
+         ==================================================================== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-main">
+            <span class="section-eyebrow">Experience</span>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">
+              Internship exposure in software programming combined with independent engineering projects and practical real-world responsibility.
+            </p>
+          </div>
+        </div>
+
+        <div class="experience-grid">
+          <article class="card exp-card reveal">
+            <div class="exp-top">
+              <span class="exp-badge">Internship Experience</span>
+              <span class="exp-duration">4 Weeks</span>
+            </div>
+            <h3>C Programming Intern</h3>
+            <p class="exp-org">CODTECH IT Solutions</p>
+            <p class="exp-dates">01 December 2025 – 29 December 2025</p>
+            <p class="exp-desc">
+              Completed a four-week internship in the C Programming domain, gaining practical exposure to programming
+              concepts and software development.
+            </p>
+            <p class="exp-note">
+              Historical internship credential only — C is documented as part of this completed internship and is not listed among current technical skills.
+            </p>
+            <div class="exp-card-footer">
+              <a
+                href="https://codtechlearning.com/api/certificates/verify-standalone/5B4886E7C7575A34"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 12l2 2 4-4" />
+                  <circle cx="12" cy="12" r="9" />
+                </svg>
+                Verify Internship Certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal reveal-delay-1">
+            <div class="exp-top">
+              <span class="exp-badge neutral">Additional Experience</span>
+              <span class="exp-duration">Hands-On &amp; Practical</span>
+            </div>
+            <h3>Practical &amp; Independent Experience</h3>
+            <p class="exp-org">Software Building &amp; Real-World Work</p>
+            <p class="exp-dates">Continuous learning alongside academics</p>
+            <ul class="exp-list">
+              <li>Independent software project development.</li>
+              <li>Practical experience deploying web applications.</li>
+              <li>Experience working with databases and backend applications.</li>
+              <li>Approximately six months of tractor operation experience after completing higher secondary education.</li>
+              <li>Agricultural work experience from school years.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Education Section
+         ==================================================================== -->
     <section class="section" id="education">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">04 / Academics</span>
-          <h2 class="section-title">Education Journey</h2>
-          <p class="section-subtitle">Academic milestones and semester-by-semester engineering performance.</p>
+          <div class="section-header-main">
+            <span class="section-eyebrow">Education</span>
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">
+              Strong academic foundation in Computer Science and Engineering with consistent semester performance.
+            </p>
+          </div>
         </div>
 
-        <div class="timeline">
-          <div class="timeline-item reveal">
-            <div class="timeline-marker"></div>
-            <div class="glass-card spotlight-card timeline-content">
-              <div class="timeline-top">
-                <span class="timeline-period">2024 – 2028</span>
-                <span class="timeline-badge">Current CGPA: 8.45</span>
+        <div class="education-stack">
+          <article class="card edu-card edu-featured reveal">
+            <div class="edu-header">
+              <div>
+                <span class="edu-year">2024–2028</span>
+                <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+                <p class="edu-inst">Dhaanish Ahmed College of Engineering (Autonomous)</p>
               </div>
-              <h3>Bachelor of Engineering (B.E.) — Computer Science and Engineering</h3>
-              <p class="timeline-institution">Dhaanish Ahmed College of Engineering (Autonomous)</p>
+              <div class="cgpa-box">
+                <span class="cgpa-label">Current CGPA</span>
+                <div class="cgpa-value">8.45</div>
+                <span class="cgpa-scale">out of 10.0</span>
+              </div>
+            </div>
 
+            <div class="semester-block">
+              <div class="semester-title">
+                Semester-wise CGPA
+                <span>Progress Tracker (4 Semesters)</span>
+              </div>
               <div class="semester-grid">
-                <div class="sem-box">
-                  <span class="sem-label">Semester 1</span>
-                  <strong class="sem-score">8.40</strong>
+                <div class="sem-item">
+                  <div class="sem-top">
+                    <span class="sem-name">Semester 1</span>
+                    <span class="sem-score">8.40</span>
+                  </div>
+                  <div class="sem-track" aria-hidden="true">
+                    <div class="sem-fill" data-width="84%"></div>
+                  </div>
                 </div>
-                <div class="sem-box">
-                  <span class="sem-label">Semester 2</span>
-                  <strong class="sem-score">8.27</strong>
+                <div class="sem-item">
+                  <div class="sem-top">
+                    <span class="sem-name">Semester 2</span>
+                    <span class="sem-score">8.27</span>
+                  </div>
+                  <div class="sem-track" aria-hidden="true">
+                    <div class="sem-fill" data-width="82.7%"></div>
+                  </div>
                 </div>
-                <div class="sem-box">
-                  <span class="sem-label">Semester 3</span>
-                  <strong class="sem-score">8.47</strong>
+                <div class="sem-item">
+                  <div class="sem-top">
+                    <span class="sem-name">Semester 3</span>
+                    <span class="sem-score">8.47</span>
+                  </div>
+                  <div class="sem-track" aria-hidden="true">
+                    <div class="sem-fill" data-width="84.7%"></div>
+                  </div>
                 </div>
-                <div class="sem-box">
-                  <span class="sem-label">Semester 4</span>
-                  <strong class="sem-score">8.34</strong>
+                <div class="sem-item">
+                  <div class="sem-top">
+                    <span class="sem-name">Semester 4</span>
+                    <span class="sem-score">8.34</span>
+                  </div>
+                  <div class="sem-track" aria-hidden="true">
+                    <div class="sem-fill" data-width="83.4%"></div>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="timeline-item reveal">
-            <div class="timeline-marker"></div>
-            <div class="glass-card spotlight-card timeline-content">
-              <div class="timeline-top">
-                <span class="timeline-period">2023 – 2024</span>
-                <span class="timeline-badge">Marks: 642 / 1000</span>
+          <div class="edu-row">
+            <article class="card edu-card reveal">
+              <span class="edu-year">2023–2024</span>
+              <h3>Higher Secondary Education (11th &amp; 12th)</h3>
+              <p class="edu-inst">Rayalaseema Junior College, Srikalahasti</p>
+              <div class="edu-score-badge">
+                Marks: <strong>642 / 1000</strong>
               </div>
-              <h3>Intermediate Education</h3>
-              <p class="timeline-institution">Rayalaseema Junior College, Srikalahasti</p>
-            </div>
-          </div>
+            </article>
 
-          <div class="timeline-item reveal">
-            <div class="timeline-marker"></div>
-            <div class="glass-card spotlight-card timeline-content">
-              <div class="timeline-top">
-                <span class="timeline-period">2022</span>
-                <span class="timeline-badge">Marks: 414 / 600</span>
+            <article class="card edu-card reveal reveal-delay-1">
+              <span class="edu-year">2022</span>
+              <h3>Secondary School Education (10th)</h3>
+              <p class="edu-inst">ZPHS Ragigunta</p>
+              <div class="edu-score-badge">
+                Marks: <strong>414 / 600</strong>
               </div>
-              <h3>Secondary School Education</h3>
-              <p class="timeline-institution">ZPHS Ragigunta</p>
-            </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section class="section" id="certifications">
+    <!-- ====================================================================
+         Certifications Section
+         ==================================================================== -->
+    <section class="section section-alt" id="certifications">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">05 / Credentials</span>
-          <h2 class="section-title">Certifications</h2>
-          <p class="section-subtitle">Verified academic coursework and technical internship credentials.</p>
+          <div class="section-header-main">
+            <span class="section-eyebrow">Certifications</span>
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">
+              Verified academic and internship credentials with direct links to inspect or validate each certificate.
+            </p>
+          </div>
         </div>
 
         <div class="cert-grid">
-          <div class="glass-card spotlight-card cert-card reveal">
-            <div class="cert-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          <!-- Certificate 1: NPTEL -->
+          <article class="card cert-card reveal">
+            <div class="cert-head">
+              <span class="cert-issuer-tag">NPTEL</span>
+              <div class="cert-verified-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
             </div>
-            <div class="cert-details">
-              <span class="cert-provider">NPTEL</span>
-              <h3>The Joy of Computing Using Python</h3>
-              <p class="cert-meta">Score Achieved: <strong>54</strong></p>
+            <h3>Joy of Computing using Python</h3>
+            <p class="cert-org">NPTEL – National Programme on Technology Enhanced Learning</p>
+            <ul class="cert-meta">
+              <li>
+                <span>Course Name</span>
+                <strong>Joy of Computing using Python</strong>
+              </li>
+              <li>
+                <span>Score</span>
+                <strong class="mono">54%</strong>
+              </li>
+              <li>
+                <span>Certificate PDF</span>
+                <strong class="mono">NPTEL25CS69S74320144404463129.pdf</strong>
+              </li>
+            </ul>
+            <div class="cert-actions">
+              <a
+                href="https://share.google/HttZq4JKUDaWQZiWu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                View Certificate
+              </a>
             </div>
-          </div>
+          </article>
 
-          <div class="glass-card spotlight-card cert-card reveal" style="--delay: 0.1s">
-            <div class="cert-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <!-- Certificate 2: CODTECH -->
+          <article class="card cert-card reveal reveal-delay-1">
+            <div class="cert-head">
+              <span class="cert-issuer-tag">CODTECH IT Solutions</span>
+              <div class="cert-verified-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
             </div>
-            <div class="cert-details">
-              <span class="cert-provider">CODTECH</span>
-              <h3>Internship Certificate</h3>
-              <p class="cert-meta">Verified Software Development Internship</p>
+            <h3>C Programming Internship</h3>
+            <p class="cert-org">CODTECH IT Solutions</p>
+            <ul class="cert-meta">
+              <li>
+                <span>Internship Domain</span>
+                <strong>C Programming</strong>
+              </li>
+              <li>
+                <span>Internship Duration</span>
+                <strong>01 December 2025 – 29 December 2025</strong>
+              </li>
+              <li>
+                <span>Period</span>
+                <strong>4 Weeks</strong>
+              </li>
+            </ul>
+            <p class="cert-footnote">
+              Note: C Programming is mentioned only as part of this historical internship certificate and is not included in the current technical skills section.
+            </p>
+            <div class="cert-actions">
+              <a
+                href="https://codtechlearning.com/api/certificates/verify-standalone/5B4886E7C7575A34"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                View Certificate
+              </a>
             </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-head">
+              <span class="cert-issuer-tag">Workshop Certificate</span>
+              <div class="cert-verified-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+            </div>
+            <h3>AI Tools Workshop</h3>
+            <p class="cert-org">Workshop covering practical AI tools and applications</p>
+            <ul class="cert-meta">
+              <li>
+                <span>Topics</span>
+                <strong>AI Productivity, Workplace Automation, AI Business Applications, AI Workflow Optimization</strong>
+              </li>
+            </ul>
+            <div class="cert-actions">
+              <a
+                href="https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971252434"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                View Certificate
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Resume Call-to-Action Banner
+         ==================================================================== -->
+    <section class="section" aria-label="Resume download">
+      <div class="container">
+        <div class="resume-banner reveal">
+          <div class="resume-banner-text">
+            <h2>Ready for Software Development Opportunities</h2>
+            <p>
+              Open a clean, print-ready version of Thallam Siddhu's official resume containing verified education,
+              technical skills, deployed projects, internship experience, and certifications.
+            </p>
+          </div>
+          <div class="resume-banner-actions">
+            <a href="resume.html" class="btn btn-white">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume
+            </a>
+            <a
+              href="https://github.com/thallam-siddhu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-translucent"
+            >
+              Visit GitHub Profile
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section" id="contact">
+    <!-- ====================================================================
+         Contact & Official Links Directory
+         ==================================================================== -->
+    <section class="section section-alt" id="contact">
       <div class="container">
-        <div class="glass-card spotlight-card contact-banner reveal">
-          <div class="contact-info">
-            <span class="section-kicker">06 / Connect</span>
-            <h2>Let's Build Practical Software Together</h2>
-            <p>
-              Explore my repositories, inspect source code, or visit TS Digital Services to try my deployed web applications.
+        <div class="section-header reveal">
+          <div class="section-header-main">
+            <span class="section-eyebrow">Get in touch</span>
+            <h2 class="section-title">Contact &amp; links</h2>
+            <p class="section-subtitle">
+              Browse my profiles and projects, or send a message directly to my email.
             </p>
           </div>
-          <div class="contact-actions">
-            <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span>GitHub (@thallam-siddhu)</span>
-            </a>
-            <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <span>TS Digital Services</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-            </a>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3>Official Links Directory</h3>
+            <p class="contact-card-lead">All verified public profiles, live deployments, and source repositories.</p>
+
+            <ul class="directory-list">
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Official Portfolio</span>
+                  <a href="https://thallam-siddhu.github.io/thallam-siddhu/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    thallam-siddhu.github.io/thallam-siddhu/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://thallam-siddhu.github.io/thallam-siddhu/" aria-label="Copy Official Portfolio URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">GitHub Profile</span>
+                  <a href="https://github.com/thallam-siddhu" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    github.com/thallam-siddhu
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://github.com/thallam-siddhu" aria-label="Copy GitHub Profile URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Smart Weather (Live)</span>
+                  <a href="https://smart-weather-tau.vercel.app/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    smart-weather-tau.vercel.app/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://smart-weather-tau.vercel.app/" aria-label="Copy Smart Weather URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Easy Compiler (Live)</span>
+                  <a href="https://easy-compiler.onrender.com/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    easy-compiler.onrender.com/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://easy-compiler.onrender.com/" aria-label="Copy Easy Compiler URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">PasswordVault (GitHub)</span>
+                  <a href="https://github.com/thallam-siddhu/passwordvault" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    github.com/thallam-siddhu/passwordvault
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://github.com/thallam-siddhu/passwordvault" aria-label="Copy PasswordVault GitHub URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Hostel Management System (Live)</span>
+                  <a href="https://hostel-management-system-n82f.onrender.com/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    hostel-management-system-n82f.onrender.com/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://hostel-management-system-n82f.onrender.com/" aria-label="Copy Hostel Management System URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Calculator Pro (Live)</span>
+                  <a href="https://calculator-two-sandy-72.vercel.app/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    calculator-two-sandy-72.vercel.app/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="" aria-label="Copy Calculator Pro URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+
+              <li class="directory-item">
+                <div class="dir-info">
+                  <span class="dir-label">Student Hub (Live)</span>
+                  <a href="https://student-hub-psi-self.vercel.app/" target="_blank" rel="noopener noreferrer" class="dir-url">
+                    student-hub-psi-self.vercel.app/
+                  </a>
+                </div>
+                <div class="dir-actions">
+                  <button type="button" class="icon-btn" data-copy="https://student-hub-psi-self.vercel.app/" aria-label="Copy Student Hub URL" title="Copy URL">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card contact-card reveal reveal-delay-1">
+            <h3>Send me an email</h3>
+            <p class="contact-card-lead">
+              Send your message to <a href="mailto:thallamsiddhureddy@gmail.com">thallamsiddhureddy@gmail.com</a>.
+              Your email app will open with the message ready to review and send.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" autocomplete="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject">Subject</label>
+                <input type="text" id="senderSubject" name="senderSubject" placeholder="e.g., Project Collaboration or Opportunity" required />
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="senderMessage" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13" />
+                  <path d="m22 2-7 20-4-9-9-4Z" />
+                </svg>
+                Send via email
+              </button>
+
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="form-notice">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+              <span>
+                Selecting the button opens your email application. Review the message and select Send to deliver it.
+              </span>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-content">
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
       <div class="footer-brand">
-        <span class="footer-ts">TS</span>
-        <span>Thallam Siddhu Official</span>
+        <svg class="ts-logo" width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="url(#tsBrandGrad)" />
+          <path d="M9.5 15.5H26.5V20H20.3V34H15.7V20H9.5V15.5Z" fill="#FFFFFF" />
+          <path d="M27.2 20.6C27.2 17.5 29.8 15.4 33.7 15.4C36.3 15.4 38.4 16.3 39.8 17.7L37.2 20.9C36.2 20 35 19.4 33.6 19.4C32.2 19.4 31.5 20 31.5 20.8C31.5 21.6 32.1 22 34.3 22.5L35.4 22.8C38.9 23.6 40.5 25.3 40.5 28.4C40.5 32 37.7 34.3 33.2 34.3C30.2 34.3 27.6 33.2 26 31.5L28.6 28.1C29.8 29.3 31.5 30.1 33.3 30.1C35 30.1 36 29.4 36 28.5C36 27.6 35.3 27.2 33.1 26.6L32 26.3C28.7 25.5 27.2 23.8 27.2 20.6Z" fill="#93C5FD" />
+        </svg>
+        <div>
+          <p class="footer-copy">Developed by Thallam Siddhu | Thallam Siddhu Official</p>
+          <span class="footer-sub">Software Developer · India</span>
+        </div>
       </div>
-      <p class="footer-credit">
-        Developed by Thallam Siddhu | <a href="https://ts-digital-services.vercel.app/" target="_blank" rel="noopener noreferrer">TS Digital Services</a>
-      </p>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+        Top
+      </a>
     </div>
   </footer>
+
+  <!-- ======================================================================
+       Project Details Modal
+       ====================================================================== -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-index-badge" id="modalBadge" style="position: static; display: inline-block;">01</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="modalDesc"></p>
+
+        <div class="modal-section-label">Key Features</div>
+        <ul class="modal-features" id="modalFeatures"></ul>
+
+        <div id="modalExtraWrap" hidden>
+          <div class="modal-section-label">Supported Languages</div>
+          <p id="modalExtra" class="project-langs-note" style="margin-bottom: 1.25rem;"></p>
+        </div>
+
+        <div class="modal-section-label">Technologies</div>
+        <div class="project-tech" id="modalTech" style="margin-bottom: 0;"></div>
+      </div>
+      <div class="modal-footer" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
 
   <script src="script.js"></script>
 </body>
